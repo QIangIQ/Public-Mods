@@ -36,6 +36,11 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-01**
+- New: `QIangIQsAudioMixer`, `QIangIQsDangerZones`, `QIangIQsAutoTag`, `QIangIQsAllyLaser`, `QIangIQsSquadVitals`, `QIangIQsTeamCooldownBars`, `QIangIQsHideTeamPanels`, `QIangIQsCritGauge`, `QIangIQsSpeedGauge`, `QIangIQsHoneycombII`, `QIangIQsHoneycombIII`, `QIangIQsHereticStrikeTeam`, `QIangIQsRindaKarnak`, `QIangIQsMaccabianHelmet` (needs Custom Assets) and `QIangIQsCompanionLink` (needs the QIQ Companion app).
+- Updated: `QIangIQsSyncChannel` (works with older Vox Manifold versions without temporary watches: party members still sync), `QIangIQsHoneycombI`, `QIangIQsHitboxView`, `QIangIQsCookedMacroManager`, `QIangIQsToughnessGauge`, `QIangIQsRearview`, `QIangIQsIsoCam`, `QIangIQsBoltgunFlamer`, `QIangIQsBowieKnife`, `QIangIQsButterflyKnife`, `QIangIQsStiletto`, `QIangIQsBayonet`.
+- All of these are untested in game unless the mod's own page says otherwise.
+
 **2026-11-20**
 - Dioscurio's mods are now here too, as `Dioscurio-*` zips: `DioProfiler` (per-mod frame profiler), `DiosPotato` (render settings below what the menu allows), `DiosSimplePowah`, `DiosWardrobe` (For the Drip by Adspartan, MIT, with Vox Manifold outfit sharing) and `DiosWardrobeExtra`, `EquipCrashGuard`, `DiosHavocTracker`, `DiosSorter`, `DiosMarkerTool`, `DiosHandholder`, `DiosWarpSickness` and `FoxyJumpscareMod`.
 - Also here: `DiosFixedAura`, `DiosFixedCaptainShield` and `DiosFixedCursedBlade` (Aura, Captain Shield and Cursed Blade by Seph) and `DiosFixedForTheEmperor` (For the Emperor by Seventeen), each with the original author's permission. They register under the original mod ids, so remove the original folder before installing one.
