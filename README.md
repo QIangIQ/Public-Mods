@@ -36,6 +36,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-04**
+- New: `QIangIQsAC6HUD`: the ARMORED CORE VI combat HUD, scan (key V), mission intro and system voice on foot, without the mech. Contains audio and textures taken from ARMORED CORE VI, shared for personal use only. Not yet tested in a live mission.
+
 **2026-12-01**
 - New: `QIangIQsAudioMixer`, `QIangIQsDangerZones`, `QIangIQsAutoTag`, `QIangIQsAllyLaser`, `QIangIQsSquadVitals`, `QIangIQsTeamCooldownBars`, `QIangIQsHideTeamPanels`, `QIangIQsCritGauge`, `QIangIQsSpeedGauge`, `QIangIQsHoneycombII`, `QIangIQsHoneycombIII`, `QIangIQsHereticStrikeTeam`, `QIangIQsRindaKarnak`, `QIangIQsMaccabianHelmet` (needs Custom Assets) and `QIangIQsCompanionLink` (needs the QIQ Companion app).
 - Updated: `QIangIQsSyncChannel` (works with older Vox Manifold versions without temporary watches: party members still sync), `QIangIQsHoneycombI`, `QIangIQsHitboxView`, `QIangIQsCookedMacroManager`, `QIangIQsToughnessGauge`, `QIangIQsRearview`, `QIangIQsIsoCam`, `QIangIQsBoltgunFlamer`, `QIangIQsBowieKnife`, `QIangIQsButterflyKnife`, `QIangIQsStiletto`, `QIangIQsBayonet`.
