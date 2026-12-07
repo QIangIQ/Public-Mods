@@ -36,6 +36,11 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-07** (game update 1.14)
+- Updated for 1.14: `QIangIQsAutoTag`, `QIangIQsDangerZones`, `QIangIQsUltraHavoc` (Havoc buff templates moved in 1.14), `QIangIQsDeagle`, `QIangIQsGlock`, `QIangIQsTorid`, `QIangIQsAnotherScoreboard`, `QIangIQsMartyrdom`, `QIangIQsPoE2Tree`, `QIangIQsLegacyTalents` (talent frame icon path moved in 1.14) and `QIangIQsTeamCooldownBars`.
+- Also updated with changes made since the last upload: `QIangIQsActionLookupFix`, `QIangIQsAudioMixer`, `QIangIQsBuffExpiryFlash`, `QIangIQsChainLaspistol`, `QIangIQsChainaxe2h`, `QIangIQsCompanionLink`, `QIangIQsCritGauge`, `QIangIQsCrossbow`, `QIangIQsDauntlessMaul`, `QIangIQsFactory`, `QIangIQsFingerGun`, `QIangIQsFlamerPistol`, `QIangIQsGuaranteeSuite`, `QIangIQsInstantCharacterChange`, `QIangIQsJavelin`, `QIangIQsMMJChainPistol`, `QIangIQsMMJPistol`, `QIangIQsMaccabianHelmet`, `QIangIQsMeleeArsenal`, `QIangIQsOrdis`, `QIangIQsPowerAxe`, `QIangIQsSkullRuneblade`, `QIangIQsSpeedGauge`, `QIangIQsSprays` (wall decals need Custom Assets), `QIangIQsSquadVitals`, `QIangIQsStubRifle`, `QIangIQsSurf`, `QIangIQsSwordShield`, `QIangIQsVoicelineSpammer9000`, `QIangIQsWallclimber`, `QIangIQsWarframeArsenal`, `QIangIQsYareliPrime`.
+- Mods with Custom Assets models still carry their pre-1.14 compiled models. All of these are untested in game unless the mod's own page says otherwise.
+
 **2026-12-04**
 - New: `QIangIQsAC6HUD`: the ARMORED CORE VI combat HUD, scan (key V), mission intro and system voice on foot, without the mech. Contains audio and textures taken from ARMORED CORE VI, shared for personal use only. Not yet tested in a live mission.
 
