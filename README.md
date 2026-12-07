@@ -36,6 +36,13 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-07, second round** (game update 1.14)
+- `QIangIQsTwinShields`: 1.14 damage crash fix (keeps every return value of the damage function).
+- `QIangIQsDangerZones`: pox gas check fix. `QIangIQsGeneralEnemyTracker` and `QIangIQsGeneralEnemyOutliner`: the new 1.14 Poxwalker Spewer. `QIangIQsCookedMacroManager`: 1.14 Dauntless and crossbow weapons.
+- `QIangIQsSpillway`: physics-thread crash fix. `QIangIQsChainsword2h`: hub crash fix (template renamed). `QIangIQsTalentHeat`: heat text no longer sticks to the screen edge. `QIangIQsMemoryDoctor`: overlay key now F7, startup notes go to the log.
+- Name and text updates: `QIangIQsAntiSpecialist`, `QIangIQsHitboxView`, `QIangIQsRichPresence`, `QIangIQsTreeZoom`.
+- All untested in game unless the mod's own page says otherwise.
+
 **2026-12-07** (game update 1.14)
 - Updated for 1.14: `QIangIQsAutoTag`, `QIangIQsDangerZones`, `QIangIQsUltraHavoc` (Havoc buff templates moved in 1.14), `QIangIQsDeagle`, `QIangIQsGlock`, `QIangIQsTorid`, `QIangIQsAnotherScoreboard`, `QIangIQsMartyrdom`, `QIangIQsPoE2Tree`, `QIangIQsLegacyTalents` (talent frame icon path moved in 1.14) and `QIangIQsTeamCooldownBars`.
 - Also updated with changes made since the last upload: `QIangIQsActionLookupFix`, `QIangIQsAudioMixer`, `QIangIQsBuffExpiryFlash`, `QIangIQsChainLaspistol`, `QIangIQsChainaxe2h`, `QIangIQsCompanionLink`, `QIangIQsCritGauge`, `QIangIQsCrossbow`, `QIangIQsDauntlessMaul`, `QIangIQsFactory`, `QIangIQsFingerGun`, `QIangIQsFlamerPistol`, `QIangIQsGuaranteeSuite`, `QIangIQsInstantCharacterChange`, `QIangIQsJavelin`, `QIangIQsMMJChainPistol`, `QIangIQsMMJPistol`, `QIangIQsMaccabianHelmet`, `QIangIQsMeleeArsenal`, `QIangIQsOrdis`, `QIangIQsPowerAxe`, `QIangIQsSkullRuneblade`, `QIangIQsSpeedGauge`, `QIangIQsSprays` (wall decals need Custom Assets), `QIangIQsSquadVitals`, `QIangIQsStubRifle`, `QIangIQsSurf`, `QIangIQsSwordShield`, `QIangIQsVoicelineSpammer9000`, `QIangIQsWallclimber`, `QIangIQsWarframeArsenal`, `QIangIQsYareliPrime`.
