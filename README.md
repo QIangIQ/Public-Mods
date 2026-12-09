@@ -36,6 +36,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-09**
+- `QIangIQsMeltaHandling` (new): for the retail 1.14 Meltagun. No turn-speed cap while firing, recoil climb and side-to-side drift countered through your aim (works on public servers), no gun sway, reload re-pressed until it starts, optional no spread. Untested in game.
+
 **2026-12-07, second round** (game update 1.14)
 - `QIangIQsTwinShields`: 1.14 damage crash fix (keeps every return value of the damage function).
 - `QIangIQsDangerZones`: pox gas check fix. `QIangIQsGeneralEnemyTracker` and `QIangIQsGeneralEnemyOutliner`: the new 1.14 Poxwalker Spewer. `QIangIQsCookedMacroManager`: 1.14 Dauntless and crossbow weapons.
