@@ -36,6 +36,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 
 ## Recently added
+**2026-12-15**
+- `QIangIQsMeltaHandling` 1.2.0 (updated): adds a boss weakspot aim lock for the retail Meltagun. While charging or firing (or braced, by setting) it eases your aim onto the nearest visible boss weakspot within 20 m (heads, the Beast of Nurgle's weakspot and tongue, the houndmaster's canister). Other enemies are ignored. Untested in game.
+
 **2026-12-09**
 - `QIangIQsMeltaHandling` (new): for the retail 1.14 Meltagun. No turn-speed cap while firing, recoil climb and side-to-side drift countered through your aim (works on public servers), no gun sway, reload re-pressed until it starts, optional no spread. Untested in game.
 
