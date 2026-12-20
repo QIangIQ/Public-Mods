@@ -38,6 +38,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - Mods with models, textures or audio from other games (CS2, Horizon Walker, Warframe, Genshin Impact, Satisfactory, Boltgun, Mullet Mad Jack and others) contain material that belongs to its owners, shared for personal use only.
 
 ## Recently added
+**2026-12-20**
+- Updated: `QIangIQsAC6HUD` 0.1.2: a voice line when a boss or a Trapper dies, a fixed centre dot for melee, AC6 subtitles, and it hides the rest of the HUD while it draws (panels a mod draws on its own screen layer stay visible). Contains audio and textures taken from ARMORED CORE VI, shared for personal use only. Not yet tested in a live mission.
+
 **2026-12-16**
 - New: `QIangIQsChestPreview`, `QIangIQsControlPanel`, `QIangIQsDirectorReadout`, `QIangIQsMainPathGuard`, `QIangIQsMinigameSolver`, `QIangIQsOperationsHavoc`, `QIangIQsShowcaseCam`, `QIangIQsSoloTuning`, `QIangIQsSprintSlide`, `QIangIQsAutoTag360`, `QIangIQsAK47`, `QIangIQsAhram`, `QIangIQsHorizonBlades`, `QIangIQsHorizonGuns`, `QIangIQsHorizonOrbs`, `QIangIQsRaidenShogun`, `QIangIQsStimms`, `QIangIQsStingerHounds`. `QIangIQsHorizonBlades` is split into parts (see its folder).
 - New suites (each bundles several mods on one settings page; install a suite or the single mods inside it, not both): `QIangIQsArmourySuite`, `QIangIQsCameraSuite`, `QIangIQsCombatHUD`, `QIangIQsCrosshairSuite`, `QIangIQsHUDSuite`, `QIangIQsHavocToolsSuite`, `QIangIQsLobbySuite`, `QIangIQsTalentSuite`, `QIangIQsUtilitySuite`, `QIangIQsVisualSuite`, `QIangIQsWeaponSuite`. `QIangIQsHavocToolsSuite` and `QIangIQsLobbySuite` leave out features that are not public.
