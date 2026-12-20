@@ -39,6 +39,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 ## Recently added
 **2026-12-20**
+- Updated: `QIangIQsAC6HUD` 0.1.3: for a crash reported with an older SimpleAudio installed next to it. Its audio now uses its own declarations, so any SimpleAudio version is safe, and its runtime DLLs stay loaded even if one fails to start. Not yet tested in a live mission.
 - Updated: `QIangIQsAC6HUD` 0.1.2: a voice line when a boss or a Trapper dies, a fixed centre dot for melee, AC6 subtitles, and it hides the rest of the HUD while it draws (panels a mod draws on its own screen layer stay visible). Contains audio and textures taken from ARMORED CORE VI, shared for personal use only. Not yet tested in a live mission.
 
 **2026-12-16**
