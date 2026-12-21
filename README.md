@@ -41,6 +41,14 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 ## Recently added
 **2026-12-21**
+- New: `QIangIQsMarkersSuite` (Markers AIO and Chest Preview on one settings page).
+- Updated: `QIangIQsSyncChannel`, `QIangIQsAnotherScoreboard`, `QIangIQsBismuthSword`, `QIangIQsControlPanel`, `QIangIQsCritGauge`, `QIangIQsSpeedGauge`, `QIangIQsDangerZones`. SyncChannel 2.0.1 and AnotherScoreboard 1.2.8-qiangiq.7 go together.
+- Audio fix (works with any SimpleAudio version): `QIangIQsBoltgunBolter`, `QIangIQsBoltgunChainsword`, `QIangIQsBoltgunFlamer`, `QIangIQsBoltgunPlasmaPistol`, `QIangIQsBoltgunPowerSword`, `QIangIQsFingerGun`, `QIangIQsMMJArcadePistol`, `QIangIQsMMJBat`, `QIangIQsMMJChainPistol`, `QIangIQsMMJDoubleBarrel`, `QIangIQsMMJFlameKatana`, `QIangIQsMMJIceKatana`, `QIangIQsMMJKatana`, `QIangIQsMMJMagicGlove`, `QIangIQsMMJMinigun`, `QIangIQsMMJPistol`, `QIangIQsMMJRifle`, `QIangIQsMMJShotgun`, `QIangIQsMMJSilencedUzi`, `QIangIQsMMJSniper`, `QIangIQsMMJUzi`, `QIangIQsRaidenShogun`, `QIangIQsStimms`, `QIangIQsTaunts`.
+- Suites updated (features regrouped by purpose): `QIangIQsCombatHUD`, `QIangIQsCrosshairSuite`, `QIangIQsHUDSuite`, `QIangIQsVisualSuite`, `QIangIQsWeaponSuite`, `QIangIQsCameraSuite`, `QIangIQsTalentSuite`, `QIangIQsHavocToolsSuite`, `QIangIQsArmourySuite`, `QIangIQsLobbySuite`, `QIangIQsUtilitySuite`.
+- Standalone copies updated from the suite versions: `QIangIQsAllyLaser`, `QIangIQsAntiSpecialist`, `QIangIQsAutoQuell`, `QIangIQsChatOutput`, `QIangIQsChestPreview`, `QIangIQsCookedMacroManager`, `QIangIQsEnemyBeams`, `QIangIQsGeneralEnemyOutliner`, `QIangIQsHideTeamPanels`, `QIangIQsMemoryDoctor`, `QIangIQsMortisHavocBuffs`, `QIangIQsRearview`, `QIangIQsRichPresence`, `QIangIQsRindaKarnak`, `QIangIQsSpillway`, `QIangIQsSprayerOgryn`, `QIangIQsToughnessGauge`.
+- All untested in game unless the mod's own page says otherwise.
+
+**2026-12-21**
 - New: [`companion-app/`](companion-app): the QIQ Companion second-monitor app (source), its in-game mod `QIangIQsCompanionLink` 0.2.0 and setup instructions. Not yet tested in a live mission.
 
 **2026-12-20**
