@@ -1,0 +1,19 @@
+{
+  "name": "qiq-companion",
+  "productName": "QIQ Companion",
+  "version": "0.2.0",
+  "description": "Second-monitor data sheet for Darktide, fed by QIangIQs Companion Link",
+  "author": "QIangIQ",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.18",
+    "uiohook-napi": "^1.5.5"
+  },
+  "devDependencies": {
+    "electron": "^45.4.1"
+  }
+}

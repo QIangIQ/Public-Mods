@@ -2,6 +2,8 @@
 
 Darktide mods by QIangIQ, plus the `Dioscurio-*` mods by Dioscurio. Each mod is a separate zip in [`mods/`](mods).
 
+The QIQ Companion second-monitor app, its in-game mod and setup steps are in [`companion-app/`](companion-app).
+
 ## Install
 1. Install the Darktide Mod Framework (DMF) and Darktide Mod Loader.
 2. Unzip a mod into `Warhammer 40,000 DARKTIDE\mods\` so you get `mods\<ModName>\<ModName>.mod`.
@@ -38,6 +40,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - Mods with models, textures or audio from other games (CS2, Horizon Walker, Warframe, Genshin Impact, Satisfactory, Boltgun, Mullet Mad Jack and others) contain material that belongs to its owners, shared for personal use only.
 
 ## Recently added
+**2026-12-21**
+- New: [`companion-app/`](companion-app): the QIQ Companion second-monitor app (source), its in-game mod `QIangIQsCompanionLink` 0.2.0 and setup instructions. Not yet tested in a live mission.
+
 **2026-12-20**
 - Updated: `QIangIQsAC6HUD` 0.1.3: for a crash reported with an older SimpleAudio installed next to it. Its audio now uses its own declarations, so any SimpleAudio version is safe, and its runtime DLLs stay loaded even if one fails to start. Not yet tested in a live mission.
 - Updated: `QIangIQsAC6HUD` 0.1.2: a voice line when a boss or a Trapper dies, a fixed centre dot for melee, AC6 subtitles, and it hides the rest of the HUD while it draws (panels a mod draws on its own screen layer stay visible). Contains audio and textures taken from ARMORED CORE VI, shared for personal use only. Not yet tested in a live mission.

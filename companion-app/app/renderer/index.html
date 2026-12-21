@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>QIQ Companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="title" id="titlebar"><span class="ic">Q</span><span id="title-text">QIQ Companion</span>
+  <span class="b"><i id="btn-pin" title="Keep on top">^</i><i id="btn-min">_</i><i id="btn-max">□</i><i id="btn-close">x</i></span></div>
+<div class="menu" id="menu">
+  <span class="mi" data-menu="view"><u>V</u>iew
+    <div class="drop" id="menu-view"></div></span>
+  <span class="mi" data-menu="win"><u>W</u>indow
+    <div class="drop"><div class="it" id="mi-top">Keep on top</div><div class="it" id="mi-reset">Show all panels</div><div class="it" id="mi-rotate">Rotate panels (dynamic HUD)</div><div class="it" id="mi-hud">HUD look</div><div class="it" id="mi-share">Share my game feed (spectate)</div><div class="it" id="mi-watch">Watch a friend...</div></div></span>
+</div>
+<div class="tool">
+  <span class="btn tab" data-tab="mission">Mission</span><span class="btn tab" data-tab="charts">Charts</span><span class="btn tab" data-tab="history">History</span><span class="btn tab" data-tab="report">Lobby / Report</span>
+  <span class="sep"></span>
+  T <span class="field" id="f-time">--:--</span> mission <span class="field" id="f-mission">-</span> havoc <span class="field" id="f-havoc">-</span>
+  minions <span class="field" id="f-minions">-</span> cap <span class="field" id="f-cap">-</span> dps 5s <span class="field" id="f-dps">-</span>
+  <span class="sep"></span><span class="field" id="f-replay" hidden>REPLAY</span> <span class="field" id="f-private" hidden title="private session (as PrivateMissionStatus)">PRIVATE</span>
+  <span id="spec-bar" hidden><span class="sep"></span> friend <input class="field" id="spec-addr" size="20" placeholder="ip:port" spellcheck="false"> key <input class="field" id="spec-key" size="14" spellcheck="false"> <span class="btn" id="spec-go">Watch</span> <span class="btn" id="spec-stop">Stop watching</span></span>
+</div>
+
+<!-- ============ MISSION ============ -->
+<div class="view" id="view-mission">
+<div class="main pack" id="pack">
+  <fieldset data-panel="map"><legend>Map <span class="src" id="map-src">[-]</span></legend>
+    <div class="tabs" id="map-tabs"></div>
+    <div class="mapwrap" id="mapwrap"><canvas id="map"></canvas>
+      <div class="floors" id="floors"></div>
+      <div class="maplegend"><span class="sw" style="background:#ffd700"></span>you <span class="sw" style="background:#1e6fd9"></span>team <span class="sw" style="background:#d00000"></span>special <span class="sw" style="background:#800000"></span>boss <span class="sw" style="background:#e07000"></span>elite <span class="sw" style="background:#606060"></span>roamer <span class="sw" style="background:#909090"></span>horde <span class="sw" style="background:#006400"></span>path / ability area <span class="sw" style="background:#0a246a"></span>shield <span class="sw" style="background:#2e8b57"></span>coherency <span class="sw" style="background:#c80000"></span>next respawn split <span class="sw" style="background:#e67800"></span>later splits <span class="sw" style="background:#800000"></span>planned spawn <span class="sw" style="background:#a000a0"></span>twins candidate</div>
+      <div class="mapinfo" id="map-info"></div>
+      <div class="zoom"><span class="btn" id="btn-rot" title="Turn with view / north up">North up</span><span class="btn" data-z="-1">-</span><span class="field" id="zoom-val">4.0</span><span class="btn" data-z="1">+</span></div>
+    </div></fieldset>
+  <fieldset data-panel="vitals"><legend>Vitals <span class="src">[S, Q: you; pinned]</span></legend>
+    <div id="vitals-body"></div></fieldset>
+  <fieldset data-panel="alerts"><legend>Alerts <span class="src">[lit while true; pinned]</span></legend>
+    <div class="tiles" id="alerts-body"></div></fieldset>
+  <fieldset data-panel="ch_hp"><legend>Team health % <span class="src">[live report]</span></legend><div class="ch-box"></div></fieldset>
+  <fieldset data-panel="ch_dmg"><legend>Damage dealt, running total <span class="src">[live report]</span></legend><div class="ch-box"></div></fieldset>
+  <fieldset data-panel="ch_enemies"><legend>Enemies alive by group <span class="src">[live report]</span></legend><div class="ch-box"></div></fieldset>
+  <fieldset data-panel="ch_dps"><legend>Your damage per second <span class="src">[live report]</span></legend><div class="ch-box"></div></fieldset>
+  <fieldset data-panel="squad"><legend>Squad <span class="src">[P, Q, slow.team]</span></legend>
+    <div class="lv"><table id="t-squad"></table></div></fieldset>
+  <fieldset data-panel="specials"><legend>Specials (per unit) <span class="src">[U]</span></legend>
+    <div class="lv"><table id="t-specials"></table></div></fieldset>
+  <fieldset data-panel="bosses"><legend>Monsters / captains <span class="src">[U]</span></legend>
+    <div class="lv"><table id="t-bosses"></table></div></fieldset>
+  <fieldset data-panel="next"><legend>Next spawns <span class="src">[host: Z, J, X timers; client: measured + template estimate]</span></legend>
+    <div class="lv"><table id="t-next"></table></div></fieldset>
+  <fieldset data-panel="cap"><legend>Spawn gates <span class="src" id="cap-src"></span></legend>
+    <div class="lv"><table id="t-caps"></table></div></fieldset>
+  <fieldset data-panel="progress"><legend>Mission progress <span class="src">[D main path, K medicae, O objectives]</span></legend>
+    <div class="route" id="route"></div>
+    <div style="display:grid;grid-template-columns:1.25fr 1fr;gap:4px;margin-top:3px;flex:1;min-height:0">
+      <div class="lv"><table id="t-obj"></table></div>
+      <div class="lv"><table id="t-med"></table></div>
+    </div></fieldset>
+  <fieldset data-panel="events"><legend>Event countdowns <span class="src">[O timers, V terror events, Y trickle; host for terror steps]</span></legend>
+    <div class="lv"><table id="t-ev"></table></div></fieldset>
+  <fieldset data-panel="loadout"><legend>Loadout <span class="src">[Q: abl/blz ids, weapon templates]</span></legend>
+    <div class="lv"><table id="t-loadout"></table></div></fieldset>
+  <fieldset data-panel="self"><legend>Self <span class="src">[S raw + derived]</span></legend>
+    <div class="kv" id="kv-self"></div></fieldset>
+  <fieldset data-panel="counts"><legend>Field counts <span class="src">[U, B tags]</span></legend>
+    <div class="kv" id="kv-cap"></div></fieldset>
+  <fieldset data-panel="caps"><legend>Entity caps</legend>
+    <div class="lv"><table id="t-caps2"></table></div></fieldset>
+  <fieldset data-panel="aidirector"><legend>AI director</legend>
+    <div class="kv kv2" id="kv-director"></div>
+    <div class="mu" id="dir-muts" style="font-size:11px;margin-top:2px"></div></fieldset>
+  <fieldset data-panel="plan"><legend>Spawn plan <span class="src">[G, W; host]</span></legend>
+    <div class="lv"><table id="t-plan"></table></div></fieldset>
+  <fieldset data-panel="buffs"><legend>Buffs <span class="src">[F]</span></legend>
+    <div class="lv"><table id="t-buffs"></table></div></fieldset>
+  <fieldset data-panel="stats"><legend>Stat buffs <span class="src">[T: game's combined stat_buffs]</span></legend>
+    <div class="lv"><table id="t-stats"></table></div></fieldset>
+  <fieldset data-panel="scoreboard"><legend>Scoreboard <span class="src">[slow.scoreboard: QIangIQsAnotherScoreboard stat data]</span></legend>
+    <div class="lv"><table id="t-score"></table></div></fieldset>
+  <fieldset data-panel="director"><legend>Director / context <span class="src">[D, slow.mission; pacing = host only]</span></legend>
+    <div class="kv kv2" id="kv-dir"></div>
+    <div class="lv" style="margin-top:3px"><table id="t-path"></table></div></fieldset>
+  <fieldset data-panel="input"><legend>Input <span class="src" id="in-rate"></span></legend>
+    <div class="kbd" id="kbd"></div></fieldset>
+  <fieldset data-panel="breeds"><legend>Enemies by breed <span class="src">[U, B tags]</span></legend>
+    <div class="lv"><table id="t-breeds"></table></div></fieldset>
+  <fieldset data-panel="trends"><legend>Trends 120 s <span class="src">[app samples, 1/s]</span></legend>
+    <div class="lv"><table id="t-trends"></table></div>
+    <div class="lv" style="margin-top:3px"><table id="t-rates"></table></div></fieldset>
+  <fieldset data-panel="kills"><legend>Kill feed <span class="src">[E kill: elites, specials, bosses]</span></legend>
+    <div class="lv"><table id="t-kills"></table></div></fieldset>
+  <fieldset data-panel="log"><legend>Event log <span class="src">[E]</span></legend>
+    <div class="lv"><table id="t-log"></table></div></fieldset>
+  <fieldset data-panel="near"><legend>Nearest units <span class="src">[U, B challenge_rating]</span></legend>
+    <div class="lv"><table id="t-near"></table></div></fieldset>
+</div>
+</div>
+
+<!-- ============ CHARTS ============ -->
+<div class="view" id="view-charts" hidden>
+<div class="ch-bar">Mission <select id="ch-pick"></select> <span class="mu" id="ch-src"></span></div>
+<div class="ch-grid" id="ch-grid">
+  <fieldset><legend>Health % <span class="src">[P / S, 5 s; | = down, x = death]</span></legend><div class="ch-box" id="ch-hp"></div></fieldset>
+  <fieldset><legend>Toughness % <span class="src">[P / S, 5 s]</span></legend><div class="ch-box" id="ch-tg"></div></fieldset>
+  <fieldset><legend>Damage dealt, running total <span class="src">[C pd:&lt;slot&gt;]</span></legend><div class="ch-box" id="ch-dmg"></div></fieldset>
+  <fieldset><legend>Kills, running total <span class="src">[C pk:&lt;slot&gt;]</span></legend><div class="ch-box" id="ch-kills"></div></fieldset>
+  <fieldset><legend>Toughness damage taken, running total <span class="src">[C ptg:&lt;slot&gt;]</span></legend><div class="ch-box" id="ch-tgtaken"></div></fieldset>
+  <fieldset><legend>Dodges, running total <span class="src">[C pdo:&lt;slot&gt;: entries into the dodging state, as Power_DI / AnotherScoreboard]</span></legend><div class="ch-box" id="ch-rolls"></div></fieldset>
+  <fieldset><legend>Dodges per minute <span class="src">[per 60 s]</span></legend><div class="ch-box" id="ch-dodgepm"></div></fieldset>
+  <fieldset><legend>Damage received by enemy group <span class="src">[as Power_DI defense report; C ptb / pte / pts / ptl]</span></legend><div class="ch-box" id="ch-recv"></div></fieldset>
+  <fieldset><legend>Damage received by attack type <span class="src">[C ptm / ptr / ptx]</span></legend><div class="ch-box" id="ch-recvtype"></div></fieldset>
+  <fieldset><legend>Blocks by enemy group <span class="src">[as Power_DI blocked attacks; C bkb / bke / bks / bkl]</span></legend><div class="ch-box" id="ch-blocks"></div></fieldset>
+  <fieldset><legend>Attacks dodged, running total <span class="src">[C pdg:&lt;slot&gt;: the game's dodge-success sound]</span></legend><div class="ch-box" id="ch-dodges"></div></fieldset>
+  <fieldset><legend>Toughness damage taken per minute <span class="src">[per 60 s]</span></legend><div class="ch-box" id="ch-tgpm"></div></fieldset>
+  <fieldset><legend>Enemies alive by group <span class="src">[U, classified]</span></legend><div class="ch-box" id="ch-enemies"></div></fieldset>
+  <fieldset><legend>Your damage per second <span class="src">[5 s window]</span></legend><div class="ch-box" id="ch-dps"></div></fieldset>
+  <fieldset><legend>Damage dealt by player <span class="src">[mission total]</span></legend><div class="ch-box" id="ch-dmg-bars"></div></fieldset>
+  <fieldset><legend>Damage taken by player <span class="src">[mission total]</span></legend><div class="ch-box" id="ch-taken-bars"></div></fieldset>
+  <fieldset><legend>Your peril % <span class="src">[S warp_pct]</span></legend><div class="ch-box" id="ch-peril"></div></fieldset>
+  <fieldset><legend>Director tension <span class="src">[D tension; host only]</span></legend><div class="ch-box" id="ch-tension"></div></fieldset>
+  <fieldset><legend>Your buff uptime % <span class="src">[F, top 12]</span></legend><div class="ch-box" id="ch-uptime"></div></fieldset>
+  <fieldset><legend>Friendly fire dealt <span class="src">[C ff:&lt;from&gt;&gt;&lt;to&gt;]</span></legend><div class="ch-box" id="ch-ff"></div></fieldset>
+  <fieldset><legend>Damage per minute <span class="src">[C pd:&lt;slot&gt;, per 60 s]</span></legend><div class="ch-box" id="ch-dpm"></div></fieldset>
+  <fieldset><legend>Damage by attack type <span class="src">[C pdm / pdr / pdx]</span></legend><div class="ch-box" id="ch-dtype"></div></fieldset>
+  <fieldset><legend>Kills by enemy group <span class="src">[C pkb / pke / pks / pkl]</span></legend><div class="ch-box" id="ch-kgroup"></div></fieldset>
+  <fieldset><legend>What downed or killed the team <span class="src">[E state + last hit]</span></legend><div class="ch-box" id="ch-causes"></div></fieldset>
+  <fieldset><legend>Frame rate <span class="src">[Link frame time]</span></legend><div class="ch-box" id="ch-fps"></div></fieldset>
+  <fieldset><legend>Worst frame per sample (ms) <span class="src">[hitch = over 28 ms and 1.8x average]</span></legend><div class="ch-box" id="ch-worst"></div></fieldset>
+  <fieldset><legend>Darktide CPU % <span class="src">[read by the app; all cores = 100]</span></legend><div class="ch-box" id="ch-cpu"></div></fieldset>
+  <fieldset><legend>Darktide memory (MB) <span class="src">[working set]</span></legend><div class="ch-box" id="ch-ram"></div></fieldset>
+</div>
+</div>
+
+<!-- ============ HISTORY ============ -->
+<div class="view" id="view-history" hidden>
+<div class="ch-hero" id="hi-hero"></div>
+<div class="ch-grid">
+  <fieldset><legend>Your damage per minute, by mission <span class="src">[saved reports, oldest left]</span></legend><div class="ch-box" id="hi-dpm"></div></fieldset>
+  <fieldset><legend>Your accuracy %, by mission <span class="src">[shots with hit data]</span></legend><div class="ch-box" id="hi-acc"></div></fieldset>
+  <fieldset><legend>Team downs and deaths, by mission</legend><div class="ch-box" id="hi-downs"></div></fieldset>
+  <fieldset><legend>Mission length (minutes)</legend><div class="ch-box" id="hi-len"></div></fieldset>
+  <fieldset><legend>Your share of team damage %, by mission</legend><div class="ch-box" id="hi-share"></div></fieldset>
+  <fieldset><legend>Missions played, by map</legend><div class="ch-box" id="hi-maps"></div></fieldset>
+  <fieldset><legend>What downed or killed you, all missions</legend><div class="ch-box" id="hi-causes"></div></fieldset>
+  <fieldset><legend>Your damage per minute, by class <span class="src">[average]</span></legend><div class="ch-box" id="hi-class"></div></fieldset>
+  <fieldset><legend>Fastest win, by map (minutes)</legend><div class="ch-box" id="hi-fast"></div></fieldset>
+  <fieldset><legend>Your dodges per minute, by mission <span class="src">[dodge rolls]</span></legend><div class="ch-box" id="hi-dodge"></div></fieldset>
+  <fieldset><legend>Your toughness damage taken per minute, by mission</legend><div class="ch-box" id="hi-tg"></div></fieldset>
+</div>
+</div>
+
+<!-- ============ LOBBY / REPORT ============ -->
+<div class="view" id="view-report" hidden>
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:4px;flex:0 0 auto">
+  <fieldset><legend>Party <span class="src">[slow.party]</span></legend><div class="lv"><table id="t-party"></table></div></fieldset>
+  <fieldset><legend>Havoc orders <span class="src">[slow.lobby: Havoc Auspex]</span></legend><div class="lv"><table id="t-orders"></table></div></fieldset>
+</div>
+<div style="display:grid;grid-template-columns:260px minmax(0,1fr);gap:4px;flex:1;min-height:0;margin-top:4px">
+  <fieldset><legend>Missions <span class="src">[saved when a mission ends]</span></legend>
+    <div class="lv"><table id="t-reports"></table></div></fieldset>
+  <div style="display:flex;flex-direction:column;gap:4px;min-height:0;overflow:auto">
+    <fieldset style="flex:0 0 auto"><legend>Mission <span class="src" id="rep-src"></span></legend><div class="kv" id="kv-rep"></div></fieldset>
+    <fieldset style="flex:0 0 auto"><legend>Per player <span class="src">[companion frames: P / Q lines]</span></legend><div class="lv"><table id="t-rep-players"></table></div></fieldset>
+    <fieldset style="flex:0 0 auto"><legend>Scoreboard <span class="src">[QIangIQsAnotherScoreboard, last snapshot]</span></legend><div class="lv"><table id="t-rep-score"></table></div></fieldset>
+    <fieldset style="flex:0 0 auto"><legend>You <span class="src">[local counters]</span></legend><div class="kv" id="kv-rep-self"></div></fieldset>
+    <fieldset style="flex:0 0 auto"><legend>Health / toughness over time <span class="src">[5 s samples]</span></legend><div id="rep-timeline"></div></fieldset>
+  </div>
+</div>
+</div>
+
+<div class="status"><span id="s-game">game: -</span><span id="s-link">no link</span><span id="s-seq">seq -</span><span id="s-cost">link - ms</span><span id="s-units">units -</span><span id="s-err">errors -</span><span id="s-relay" hidden title="click to copy address and key"></span><span id="s-file" style="flex:1"></span></div>
+<script src="charts.js"></script>
+<script src="map.js"></script>
+<script src="pack.js"></script>
+<script src="app.js"></script>
+<script src="hud.js"></script>
+</body>
+</html>
