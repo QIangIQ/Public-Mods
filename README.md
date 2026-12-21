@@ -41,6 +41,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 ## Recently added
 **2026-12-21**
+- Updated: `QIangIQsAC6HUD` 0.1.5: Dreg captains get a boss bar, a captain's ACS bar follows the void shield, the current objective stays on screen with markers, and holding Tab shows an AC6-style scoreboard. Not yet tested in a live mission.
 - Updated: `QIangIQsAC6HUD` 0.1.4: the AP number shows your current health / max health by default (switch under Gauges). Not yet tested in a live mission.
 - New: `QIangIQsMarkersSuite` (Markers AIO and Chest Preview on one settings page).
 - Updated: `QIangIQsSyncChannel`, `QIangIQsAnotherScoreboard`, `QIangIQsBismuthSword`, `QIangIQsControlPanel`, `QIangIQsCritGauge`, `QIangIQsSpeedGauge`, `QIangIQsDangerZones`. SyncChannel 2.0.1 and AnotherScoreboard 1.2.8-qiangiq.7 go together.
