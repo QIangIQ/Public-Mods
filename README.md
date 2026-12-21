@@ -41,6 +41,8 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 ## Recently added
 **2026-12-21**
+- Fixed: the standalone copies made from the suites could not load their extra script files (for example `QIangIQsGeneralEnemyOutliner` spammed "attempt to index upvalue 'ModUtils' (a boolean value)"). Re-download: `QIangIQsAntiSpecialist`, `QIangIQsAutoQuell`, `QIangIQsChatOutput`, `QIangIQsChestPreview`, `QIangIQsCookedMacroManager`, `QIangIQsGeneralEnemyOutliner`, `QIangIQsHitboxView`, `QIangIQsMemoryDoctor`, `QIangIQsMortisHavocBuffs`, `QIangIQsRichPresence`, `QIangIQsRindaKarnak`, `QIangIQsSpecialTracer`, `QIangIQsSpillway`, `QIangIQsSprayerOgryn`, `QIangIQsTalentHeat`, `QIangIQsToughnessGauge`, `QIangIQsTrappers`.
+- New standalone: `QIangIQsSupplyReadout` (was only in the Utility Suite).
 - Updated: `QIangIQsAC6HUD` 0.1.5: Dreg captains get a boss bar, a captain's ACS bar follows the void shield, the current objective stays on screen with markers, and holding Tab shows an AC6-style scoreboard. Not yet tested in a live mission.
 - Updated: `QIangIQsAC6HUD` 0.1.4: the AP number shows your current health / max health by default (switch under Gauges). Not yet tested in a live mission.
 - New: `QIangIQsMarkersSuite` (Markers AIO and Chest Preview on one settings page).
