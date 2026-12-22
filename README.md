@@ -17,18 +17,14 @@ DMF loads `mod_load_order.txt` from top to bottom; the dependencies written in a
 dmf
 CustomAssets                # optional: only for mods with custom models/icons
 QIangIQsSyncChannel         # needed by the mods that sync between players
-QIangIQsLegacyTalents       # optional for Novitiate
-QIangIQsMartyrdom           # optional for Novitiate (do not run both trees at once)
-QIangIQsScumHook            # optional for Novitiate (gives the Chain Hook its hook head model)
-QIangIQsNovitiate
+QIangIQsNovitiate           # below CustomAssets
 QIangIQsJavelin
 QIangIQsSwordShield
 QIangIQsBell                # below CustomAssets and below SoloPlay if you use it
 ```
 
-- `QIangIQsNovitiate` works on its own. LegacyTalents, Martyrdom, ScumHook and CustomAssets are optional lookups; without them the Novitiate just skips the matching extra (no legacy-tree detection, the chain keeps its own spear head, no Martyrdom conflict warning). `realms_loadout` is only needed for its gear screen.
+- `QIangIQsNovitiate` (8.0.0) puts the Sister Lacrima model on your own characters of the official Novitiate class. It needs Custom Assets 3.x; download the code zip plus the `_Mesh` and `_Textures` zips of each model set you want (see `mods/QIangIQsNovitiate.zip`'s README).
 - `QIangIQsJavelin` and `QIangIQsSwordShield` do not need `SimpleAudio` or any other helper mod; Custom Assets only adds the models and icons.
-- If you see `AnimationStateMachine ... does not exist` after pressing F8 or using the Chain Hook, re-download the current Novitiate zip, run `CUSTOM_ASSETS_PATCH.bat` with the game closed, and check the order above.
 
 ## Single-file fixes (2026-10-27)
 Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each one goes to the same relative path under `Warhammer 40,000 DARKTIDE\mods\` (the folder inside `hotfix/` is the mod folder). Close the game first. No Custom Assets patcher run is needed for these.
@@ -37,9 +33,13 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - `QIangIQsAnotherScoreboard` is based on AnotherScoreboard and `QIangIQsMultiBind` is based on MultiBind by Seph. Credit to their original authors.
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 - Suites bundle mods by other authors (for example AutoLoot, BetterLoadouts, DynamicCrosshair, LookAround, NumericUI). Credit to their original authors.
+- The Sister Lacrima model in the `QIangIQsNovitiate_Lacrima_*` zips was made by Ryan Reos and belongs to its creator; shared for personal use only.
 - Mods with models, textures or audio from other games (CS2, Horizon Walker, Warframe, Genshin Impact, Satisfactory, Boltgun, Mullet Mad Jack and others) contain material that belongs to its owners, shared for personal use only.
 
 ## Recently added
+**2026-12-22**
+- Updated: `QIangIQsNovitiate` (Sister Lacrima model on the Novitiate class), now split so updates stay small: `QIangIQsNovitiate.zip` (code), `QIangIQsNovitiate_Lacrima_<Set>_Mesh.zip` (about 8 MB each) and `QIangIQsNovitiate_Lacrima_<Set>_Textures` (split into parts) for Base (needed), LustRose, BloodRose and WhiteRose. Hand update: her own glove is now fitted to the game's hand and finger bones (only the `_Mesh` zips changed). Not yet tested in a live mission.
+
 **2026-12-21**
 - Fixed: the standalone copies made from the suites could not load their extra script files (for example `QIangIQsGeneralEnemyOutliner` spammed "attempt to index upvalue 'ModUtils' (a boolean value)"). Re-download: `QIangIQsAntiSpecialist`, `QIangIQsAutoQuell`, `QIangIQsChatOutput`, `QIangIQsChestPreview`, `QIangIQsCookedMacroManager`, `QIangIQsGeneralEnemyOutliner`, `QIangIQsHitboxView`, `QIangIQsMemoryDoctor`, `QIangIQsMortisHavocBuffs`, `QIangIQsRichPresence`, `QIangIQsRindaKarnak`, `QIangIQsSpecialTracer`, `QIangIQsSpillway`, `QIangIQsSprayerOgryn`, `QIangIQsTalentHeat`, `QIangIQsToughnessGauge`, `QIangIQsTrappers`.
 - New standalone: `QIangIQsSupplyReadout` (was only in the Utility Suite).
@@ -120,7 +120,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 **Earlier**
 - **The Bell map** (`QIangIQsBell` 0.2.16, Vermintide 2's The Bell): too big for one file, so it is in [`bell/`](bell) as 10 parts plus a join script. See [`bell/README.md`](bell/README.md).
-- `QIangIQsNovitiate`: a Zealot-variant "class" with its own talent tree and abilities (press F8 on a Zealot to mark it as a Novitiate). Needs `realms_loadout` for its gear screen. The optional Sister Lacrima model is not included (too large); the default Dauntless look works without it.
+- `QIangIQsNovitiate`: older Zealot-variant versions (F8 class, own talent tree) were replaced on 2026-12-07 by 8.0.0, which only adds the Sister Lacrima model to the official Novitiate class.
 - `QIangIQsJavelin` (throwing spear) and `QIangIQsSprayerOgryn` (enemy used by The Bell map). `QIangIQsCrossbow`, `QIangIQsFlamerPistol`, `QIangIQsAnotherScoreboard`, `QIangIQsSyncChannel`, `QIangIQsSwordShield` and `QIangIQsPowerAxe` were updated.
 - Mods with custom models (Novitiate, Javelin, Crossbow, Flamer Pistol, SwordShield: heater shield and HUD icon) need Custom Assets: run its `CUSTOM_ASSETS_PATCH.bat` with the game closed after installing.
 - Weapons: `QIangIQsCrossbow`, `QIangIQsFlamerPistol`, `QIangIQsMeltagun`, `QIangIQsSwordShield`, `QIangIQsChainLaspistol`, `QIangIQsPowerAxe`.
