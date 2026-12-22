@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsCombatHUD: Hit Volumes 0.1.1: no LineObject 'reset' error spam while a level loads
 - QIangIQsMeltaHandling: Melta Handling 1.3.2: target entries named Rinda, Rodin and Prophet of Decay (`9785a52`)
 - QIangIQsMeltaHandling: Melta Handling 1.3.1: DESCRIPTION.txt for 1.3.1 (daemonhosts only when awake and fighting, Heinous Rituals ritualists first; the 1.3.1 code went out in 6839e2c under the 1.3.0 message) (`710882c`)
 - QIangIQsMeltaHandling: Melta Handling 1.3.0: target priority list (bosses, ogryns, maulers) and aim lock toggle (key or triple right-click) with notification, ability sound and voice (`6839e2c`)
