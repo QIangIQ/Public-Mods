@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsUtilitySuite: Memory Doctor heap HUD no longer pops up on its own and the FPS/heap overlay starts off
 - QIangIQsSquadVitals: hidden rows (heat, peril, ammo...) no longer leave a gap; rows below move up and the block background shrinks
 - QIangIQsHorizonMaulShields: 1.2.1, gives the Cruncher to the Kanabo mod when its Cruncher option is on
 - QIangIQsSteelKanabo: 1.2.0, Cyberpunk Kanabo on the Cruncher (Ogryn two-handed hammer) with its own toggle and fit sliders; Steel Kanabo model now in the zip
