@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsWeaponSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsVisualSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsUtilitySuite: Hitbox wireframes renamed Enemy hitbox wireframes; Outliner thickness and Macro Manager unit texts in plain words; suite menu texts fixed
 - QIangIQsTalentSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
