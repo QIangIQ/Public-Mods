@@ -38,9 +38,8 @@ if "%DONE%"=="" ( echo Nothing was picked. & goto fail )
 rd /s /q "%DL%"
 echo.
 echo Done. Now:
-echo  1. Check that mod_load_order.txt has a line QIangIQsNovitiate, below CustomAssets.
-echo  2. Run CUSTOM_ASSETS_PATCH.bat in the "Warhammer 40,000 DARKTIDE" folder and wait until it finishes.
-echo  3. Start the game.
+echo  1. Add the line QIangIQsNovitiate to mod_load_order.txt, below CustomAssets.
+echo  2. Start the game. Custom Assets patches the model in by itself while it starts.
 if "%~1"=="" pause
 exit /b 0
 

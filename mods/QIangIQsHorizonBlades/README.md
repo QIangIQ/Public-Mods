@@ -1,5 +1,7 @@
 # QIangIQsHorizonBlades
 
+**Easiest: [download it as one normal zip](https://github.com/QIangIQ/Public-Mods/releases/download/large-mods/QIangIQsHorizonBlades.zip).** Nothing to join.
+
 **What it does:** Shows Horizon Walker blades over the swords, knives and relic blades.
 
 This mod is 129 MB, more than GitHub allows in one file, so it is split into 2 parts.

@@ -1,5 +1,7 @@
 # QIangIQsBell 0.2.16 (Vermintide 2's The Bell in Darktide)
 
+**Easiest: [download it as one normal zip](https://github.com/QIangIQ/Public-Mods/releases/download/large-mods/QIangIQsBell.zip).** Nothing to join.
+
 **What it does:** Adds a SoloPlay mission set in Vermintide 2's The Bell map.
 
 The map is 898 MB, more than GitHub allows in one file, so it is split into 10 parts.
@@ -13,12 +15,12 @@ SHA-256 of the joined zip: `ea0466d1b2d836526a9f0e4529a3aafa6a2ea357df32d5552050
 **Install**
 1. Extract into `Warhammer 40,000 DARKTIDE/mods` so you get `mods/QIangIQsBell/QIangIQsBell.mod`.
 2. Add `QIangIQsBell` to `mods/mod_load_order.txt`, below `CustomAssets`.
-3. With the game closed, run `CUSTOM_ASSETS_PATCH.bat` in the game folder (the map is a Custom Assets build).
+3. Start the game: Custom Assets 3.0.0 or newer patches it in by itself (the map is a Custom Assets build).
 
 **Needs:** Darktide Mod Framework, Custom Assets, SoloPlay. For co-op through Realms: Realms, QIangIQsSyncChannel and Vox Manifold. Optional: QIangIQsSprayerOgryn (boss).
 
 **Play:** start "The Bell (Vermintide 2) - QIangIQ" from the SoloPlay mission list. Blow the brick seal with the breach charge, follow the path to the bell, break its three chain holds, then escape.
 
-**Hotfix 7 (2026-11-09):** after installing, also extract `QIangIQsBell-0.2.16-hotfix7.zip` into `mods` and overwrite, then run `CUSTOM_ASSETS_PATCH.bat` again with the game closed (hotfix 7 adds a new model, the Vermintide 2 sky dome). If you use the low-VRAM `lite` overlay, extract hotfix 7 after it. Hotfix 7 replaces three scripts and adds the sky dome. New in hotfix 7: the host mission used for sky and lighting is a setting (default Archivum Sycorax; restart the game after changing it), the VT2 stormy sky dome (on by default) and an optional VT2 lighting look (off by default) with fog, sun and colour settings, a crash from far hordes when a player is off the main path is fixed, and the navmesh joins the main path into one piece so enemies follow you down stairs and drops (setting). It also includes everything from hotfixes 1 to 6: Havoc mutators no longer crash the Bell at start, renegade snipers and trickle hordes no longer crash it mid-mission, players joining someone else's run no longer crash on the breach charge or the Sprayer Ogryn boss, a melee swing at a pickup on the ground no longer crashes, enemies start once players leave the start building, and the breach charge sits at chest height facing the players (height and turn are in the mod options).
+**Hotfix 7 (2026-11-09):** after installing, also extract `QIangIQsBell-0.2.16-hotfix7.zip` into `mods` and overwrite with the game closed (hotfix 7 adds a new model, the Vermintide 2 sky dome). If you use the low-VRAM `lite` overlay, extract hotfix 7 after it. Hotfix 7 replaces three scripts and adds the sky dome. New in hotfix 7: the host mission used for sky and lighting is a setting (default Archivum Sycorax; restart the game after changing it), the VT2 stormy sky dome (on by default) and an optional VT2 lighting look (off by default) with fog, sun and colour settings, a crash from far hordes when a player is off the main path is fixed, and the navmesh joins the main path into one piece so enemies follow you down stairs and drops (setting). It also includes everything from hotfixes 1 to 6: Havoc mutators no longer crash the Bell at start, renegade snipers and trickle hordes no longer crash it mid-mission, players joining someone else's run no longer crash on the breach charge or the Sprayer Ogryn boss, a melee swing at a pickup on the ground no longer crashes, enemies start once players leave the start building, and the breach charge sits at chest height facing the players (height and turn are in the mod options).
 
 **Low VRAM?** The `lite` folder has an overlay with 512 px textures and simplified meshes, for graphics cards that run out of memory.

@@ -1,5 +1,7 @@
 # QIangIQsMMJHud
 
+**Easiest: [download it as one normal zip](https://github.com/QIangIQ/Public-Mods/releases/download/large-mods/QIangIQsMMJHud.zip).** Nothing to join.
+
 **What it does:** Shrinks the game view into an inner screen with a frame, like Mullet Mad Jack.
 
 This mod is 144 MB, more than GitHub allows in one file, so it is split into 2 parts.

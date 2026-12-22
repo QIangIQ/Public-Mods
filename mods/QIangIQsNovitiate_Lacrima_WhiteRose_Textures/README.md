@@ -1,5 +1,7 @@
 # QIangIQsNovitiate_Lacrima_WhiteRose_Textures
 
+**You probably do not need these parts: [download the finished zip](https://github.com/QIangIQ/Public-Mods/releases/download/lacrima/Lacrima_WhiteRose_full.zip)**, see [lacrima/README.md](../../lacrima/README.md).
+
 **What it is:** Sister Lacrima model set (WhiteRose colour, optional): textures for QIangIQsNovitiate
 
 Part of the modular QIangIQsNovitiate download: get `mods/QIangIQsNovitiate.zip` (the code) as well. Its README lists every part.
@@ -12,4 +14,4 @@ This zip is 422 MB, more than GitHub allows in one file, so it is split into 5 p
 
 SHA-256 of the joined zip: `a57065642ef424895abf7153c704d364a8c1cc980c2ab0117b3c40c5280388e2`
 
-**Install:** extract into `Warhammer 40,000 DARKTIDE/mods` (it fills `mods/QIangIQsNovitiate/Custom`), then run the Custom Assets patcher with the game closed.
+**Install:** extract into `Warhammer 40,000 DARKTIDE/mods` (it fills `mods/QIangIQsNovitiate/Custom`) with the game closed. Custom Assets 3.0.0 or newer patches it in by itself at the next game start.

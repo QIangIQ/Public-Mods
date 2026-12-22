@@ -103,16 +103,16 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - `DiosWarpSickness` and `FoxyJumpscareMod` are **source only**: the art and audio they use belong to Supercell, Scott Cawthon and other rights holders, and are not redistributed here. Both carry an `assets/README.txt` saying what is missing and where it came from. They install and run without those files; the missing parts simply do not draw or make a noise.
 
 **2026-11-13**
-- New: `QIangIQsReviveDance` 0.1.0 (your character dances California Gurls while you revive or free a teammate; only you see it). Needs Custom Assets: run `CUSTOM_ASSETS_PATCH.bat` with the game closed after installing. The dance motion is retargeted from a Helldivers 2 community emote mod.
+- New: `QIangIQsReviveDance` 0.1.0 (your character dances California Gurls while you revive or free a teammate; only you see it). Needs Custom Assets (3.0.0 or newer patches by itself when the game starts). The dance motion is retargeted from a Helldivers 2 community emote mod.
 **2026-11-12**
 - QIangIQsAntiSpecialist 0.3.2: fixes a possible crash (raycasts no longer run while the physics thread is busy); tuning log now off by default.
 **2026-11-09**
 - New tools: `QIangIQsAntiSpecialist` (counters for Trapper, Poxburster, Pox Hound and Mutant), `QIangIQsAutoQuell` (automatic quelling for Psyker staves, stop percentage per staff, optional Warp Siphon toggle), `QIangIQsBuffExpiryFlash` (flash when an attack buff from an action runs out), `QIangIQsToughnessGauge` (toughness speedometer on the HUD), `QIangIQsRichPresence` (Discord Rich Presence, no DLL needed).
-- New CS2 weapons: `QIangIQsButterflyKnife` 1.8.10, `QIangIQsBayonet`, `QIangIQsStiletto`, `QIangIQsBowieKnife` (Combat Knife, optional Duelling Swords for the Butterfly Knife), `QIangIQsDeagle` and `QIangIQsGlock` (pistols). They need Custom Assets: run `CUSTOM_ASSETS_PATCH.bat` with the game closed after installing. CS2 sounds play through `SimpleAudio` if you have it.
+- New CS2 weapons: `QIangIQsButterflyKnife` 1.8.10, `QIangIQsBayonet`, `QIangIQsStiletto`, `QIangIQsBowieKnife` (Combat Knife, optional Duelling Swords for the Butterfly Knife), `QIangIQsDeagle` and `QIangIQsGlock` (pistols). They need Custom Assets (3.0.0 or newer patches by itself when the game starts). CS2 sounds play through `SimpleAudio` if you have it.
 - New: `QIangIQsModelSync` 2.0.0 (party members see each other's QIangIQ model and weapon replacer mods; needs `QIangIQsSyncChannel` and Vox Manifold), `QIangIQsStatTotals` (HUD box with your live combined stat totals), `QIangIQsMMJHud` (Mullet Mad Jack style HUD frame; split into parts, see [`mods/QIangIQsMMJHud`](mods/QIangIQsMMJHud)).
 - The CS2 weapons contain models, animations and sounds from Counter-Strike 2, and `QIangIQsMMJHud` contains art and sound from Mullet Mad Jack. They belong to their respective owners.
 - Updated: `QIangIQsTrappers` (now with its own Trapper auto-dodge), `QIangIQsFingerGun` 0.1.2, `QIangIQsMMJPistol` 0.1.1, `QIangIQsMMJChainPistol` 0.1.1, `QIangIQsTaunts`, `QIangIQsTalentHeat`, `QIangIQsCoherencyZone`, `QIangIQsBismuthSword`.
-- The Bell: hotfix 7 in [`bell/`](bell) (new VT2 sky and lighting options, host mission setting, a far-horde crash fix, navmesh fix). Run `CUSTOM_ASSETS_PATCH.bat` after extracting it.
+- The Bell: hotfix 7 in [`bell/`](bell) (new VT2 sky and lighting options, host mission setting, a far-horde crash fix, navmesh fix). Custom Assets 3.0.0 or newer patches it in by itself at the next game start.
 **2026-11-04**
 - New custom weapons: `QIangIQsFingerGun`, the `QIangIQsMMJ*` weapons (Arcade Pistol, Bat, Chain Pistol, Double Barrel, Flame Katana, Ice Katana, Katana, Magic Glove, Minigun, Pistol, Plasma Gun, Rail Gun, Rifle, Shotgun, Silenced Uzi, Sniper, Uzi) and the `QIangIQsBoltgun*` weapons (Bolter, Chainsword, Flamer, Plasma Pistol, Power Sword). `QIangIQsTaunts` adds taunts. `QIangIQsHorizonMaulShields` adds maul and shield skins.
 - These contain art and sound from Mullet Mad Jack, Warhammer 40,000: Boltgun and Horizon Walker. They belong to their respective owners.
@@ -126,7 +126,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - **The Bell map** (`QIangIQsBell` 0.2.16, Vermintide 2's The Bell): too big for one file, so it is in [`bell/`](bell) as 10 parts plus a join script. See [`bell/README.md`](bell/README.md).
 - `QIangIQsNovitiate`: older Zealot-variant versions (F8 class, own talent tree) were replaced on 2026-12-07 by 8.0.0, which only adds the Sister Lacrima model to the official Novitiate class.
 - `QIangIQsJavelin` (throwing spear) and `QIangIQsSprayerOgryn` (enemy used by The Bell map). `QIangIQsCrossbow`, `QIangIQsFlamerPistol`, `QIangIQsAnotherScoreboard`, `QIangIQsSyncChannel`, `QIangIQsSwordShield` and `QIangIQsPowerAxe` were updated.
-- Mods with custom models (Novitiate, Javelin, Crossbow, Flamer Pistol, SwordShield: heater shield and HUD icon) need Custom Assets: run its `CUSTOM_ASSETS_PATCH.bat` with the game closed after installing.
+- Mods with custom models (Novitiate, Javelin, Crossbow, Flamer Pistol, SwordShield: heater shield and HUD icon) need Custom Assets. Version 3.0.0 or newer patches them in by itself when the game starts; there is nothing to run.
 - Weapons: `QIangIQsCrossbow`, `QIangIQsFlamerPistol`, `QIangIQsMeltagun`, `QIangIQsSwordShield`, `QIangIQsChainLaspistol`, `QIangIQsPowerAxe`.
 - Utilities: `QIangIQsSpillway`, `QIangIQsTalentHeat`, `QIangIQsInstantCharacterChange`. `QIangIQsEnemyBeams` was updated.
 - The new weapons are fresh and may still have bugs; report them in the Discord.

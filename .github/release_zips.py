@@ -106,6 +106,6 @@ publish('lacrima', 'Sister Lacrima: one zip per colour', '''Sister Lacrima as no
 
 1. Close the game. Extract `Lacrima_Base_full.zip` into `Warhammer 40,000 DARKTIDE\\mods`, so you get `mods\\QIangIQsNovitiate`.
 2. If you want another colour too, extract that zip into the same `mods` folder and let it merge.
-3. Turn the mod on and run the patcher: step 4 in [lacrima/README.md](https://github.com/%s/blob/main/lacrima/README.md).
+3. Add `QIangIQsNovitiate` to `mods\\mod_load_order.txt`, below `CustomAssets`, and start the game. Help: [lacrima/README.md](https://github.com/%s/blob/main/lacrima/README.md).
 ''' % REPO, colours)
 print('done')

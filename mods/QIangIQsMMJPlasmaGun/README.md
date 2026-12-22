@@ -1,5 +1,7 @@
 # QIangIQsMMJPlasmaGun
 
+**Easiest: [download it as one normal zip](https://github.com/QIangIQ/Public-Mods/releases/download/large-mods/QIangIQsMMJPlasmaGun.zip).** Nothing to join.
+
 **What it does:** Replaces the Plasma Gun with Mullet Mad Jack's plasma gun, visual only.
 
 This mod is 130 MB, more than GitHub allows in one file, so it is split into 2 parts.
