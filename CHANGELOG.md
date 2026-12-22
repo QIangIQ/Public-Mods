@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsHavocToolsSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsCrosshairSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsCombatHUD: Chat Output menu shows its texts (they all showed as code names); hit shapes renamed Your hitboxes (melee and ranged) so a hitbox search finds them; suite menu texts fixed
 - QIangIQsCameraSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
