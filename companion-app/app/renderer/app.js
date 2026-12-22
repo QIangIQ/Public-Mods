@@ -54,6 +54,9 @@ function applyHud() {
 }
 $('mi-rotate').addEventListener('click', () => { settings.options.rotate = settings.options.rotate === false; Q.setOption('rotate', settings.options.rotate); applyHud(); });
 $('mi-hud').addEventListener('click', () => { settings.options.hudLook = settings.options.hudLook === false; Q.setOption('hudLook', settings.options.hudLook); applyHud(); });
+// Close with Darktide: main.js closes the app about 10 s after Darktide.exe exits (on unless unticked)
+const closeShow = () => $('mi-closegame').classList.toggle('chk', (settings.options || {}).closeWithGame !== false);
+$('mi-closegame').addEventListener('click', () => { settings.options.closeWithGame = settings.options.closeWithGame === false; Q.setOption('closeWithGame', settings.options.closeWithGame); closeShow(); });
 const pin = async () => { const on = !$('btn-pin').classList.contains('on'); const r = await Q.alwaysOnTop(on); $('btn-pin').classList.toggle('on', !!r); };
 $('btn-pin').addEventListener('click', pin); $('mi-top').addEventListener('click', pin);
 $('btn-min').addEventListener('click', () => Q.minimize()); $('btn-max').addEventListener('click', () => Q.toggleMax()); $('btn-close').addEventListener('click', () => Q.close());
@@ -642,7 +645,7 @@ function setStatus(s) {
 (async function start() {
   settings = await Q.settings(); settings.options = settings.options || {};
   $('s-file').textContent = (settings.fixture ? 'FIXTURE DATA  ' : '') + (settings.files || []).join('  ');
-  applyPanels(); showTab(settings.tab || 'mission'); setTimeout(applyHud, 0);
+  applyPanels(); showTab(settings.tab || 'mission'); setTimeout(applyHud, 0); closeShow();
   if (typeof settings.options.mapPpm === 'number') mapView.ppm = settings.options.mapPpm;
   mapView.setRotate(settings.options.mapRotate === true); rotShow(); zoomShow();
   Q.onSlow((s) => { slow = s; if (tab === 'report') renderLobby(); });

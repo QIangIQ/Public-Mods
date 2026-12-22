@@ -13,6 +13,7 @@ const { findModsDir } = require('./lib/modsdir');
 const ModManager = require('./lib/modmanager');
 const InputWatch = require('./lib/inputwatch');
 const GameWatch = require('./lib/gamewatch');
+const { createCloseWithGame } = require('./lib/closewithgame');
 const { ProcStats } = require('./lib/procstats');
 const Relay = require('./lib/relay'); // spectate: share / watch Link files over HTTP
 let procLast = null; // Darktide CPU / memory, read by the app (lib/procstats.js)
@@ -209,7 +210,12 @@ if (!app.requestSingleInstanceLock()) {
     if (settings.relay && settings.relay.share && !process.env.QIQ_SHOT) setShare(true);
     if (process.env.QIQ_WATCH) { const [a, k] = process.env.QIQ_WATCH.split(' '); setWatch(a, k); } // developer check: QIQ_WATCH="ip:port key"
     setInterval(() => { if (share || remote) sendRelay(); }, 2000);
-    if (!process.env.QIQ_SHOT) GameWatch.start((s) => { gameState = s; send('game', s); proc.watch(s.running ? s.pid : null); });
+    // Close with Darktide (Window menu, option closeWithGame, on by default); never while watching a friend.
+    const closeWithGame = createCloseWithGame({
+      enabled: () => settings.options.closeWithGame !== false && !remote,
+      onClose: () => { try { reports.finish(); } catch (e) { /* report stays unsaved */ } app.quit(); },
+    });
+    if (!process.env.QIQ_SHOT) GameWatch.start((s) => { gameState = s; send('game', s); proc.watch(s.running ? s.pid : null); closeWithGame.update(s); });
     app.on('before-quit', () => proc.stop());
     if (process.env.QIQ_SHOT) setTimeout(() => send('input', { down: ['W', 'Shift', 'M1'], counts: { W: 412, A: 220, S: 96, D: 240, Space: 61, Shift: 133, M1: 1210, M2: 388, Q: 14, F: 9, G: 6, Ctrl: 31, R: 44, E: 120 }, per_min: 284 }), 1500);
     if (settings.options.inputPanel !== false && !process.env.QIQ_SHOT) { const r = InputWatch.start((s) => send('input', s)); if (!r.ok) send('input', { error: r.reason }); }

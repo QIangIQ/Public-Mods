@@ -54,7 +54,7 @@ The status bar shows "linked" once the game is running with the mod; it shows "n
    ```
    Use your own path. Any launch options you already have go after `%command%`.
 
-It starts the app if it is not running, then starts the game as usual. Closing the game does not close the app.
+It starts the app if it is not running, then starts the game as usual.
 
 ## Optional mods it reads
 None are required. When one is loaded, the matching panels fill in:
@@ -66,6 +66,7 @@ None are required. When one is loaded, the matching panels fill in:
 ## Settings and data
 - Settings: `%APPDATA%\QIQ Companion\settings.json`. Set `"mapViewerDir"` there to a folder with `packs\<mission>\topdown.json` files if you have them; otherwise the map uses Strikemap's files.
 - Saved after-game reports and learned spawn timings live in the same folder.
+- The app closes by itself about 10 seconds after Darktide closes, if it saw the game running (the report of an unfinished mission is saved first). Untick **Close with Darktide** in the Window menu to keep it open.
 - The Input panel uses a global keyboard and mouse hook to show which keys you press. Nothing is stored or sent. Turn it off with `"inputPanel": false` under `options` in the settings file (restart the app).
 - The only network use is the optional "Share my game feed" mode (Window menu), which serves your three data files over HTTP on port 47610 with a key so a friend can watch your game in their own copy of the app.
 
