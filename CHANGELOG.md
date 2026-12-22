@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsAhram: 1.1.0, wrists and sleeves turn with the hand instead of pinching, rounder shapes, all textures 2048
 - Sister Lacrima and large mods: one normal zip each, extract and add to the load order; removed the old patcher step (Custom Assets 3.0.0 patches by itself)
 - QIangIQsCombatHUD: add Novitiate ability guides (whip, Broadcaster and Shield of Aversion floor guides and outlines; off by default; idea from Sister Telegraphs, Nexus mod 1754)
 - Large mods and Sister Lacrima: GitHub now builds one normal zip per mod (Releases) from the split parts
