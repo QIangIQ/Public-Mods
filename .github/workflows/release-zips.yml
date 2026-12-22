@@ -1,0 +1,33 @@
+name: One zip per large mod
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.zip.[0-9][0-9][0-9]'
+      - 'mods/QIangIQsNovitiate*.zip'
+      - 'lacrima/files.txt'
+      - '.github/release_zips.py'
+      - '.github/workflows/release-zips.yml'
+permissions:
+  contents: write
+concurrency:
+  group: release-zips
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /.github/
+            /lacrima/
+            /bell/
+            /mods/*/
+            /mods/QIangIQsNovitiate*
+          sparse-checkout-cone-mode: false
+      - run: python3 .github/release_zips.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUT: ${{ runner.temp }}/out

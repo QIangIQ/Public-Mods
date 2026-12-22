@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- Large mods and Sister Lacrima: GitHub now builds one normal zip per mod (Releases) from the split parts
 - QIangIQsNovitiate: one-click installer for Sister Lacrima (downloads, checks and extracts every part), help for "corrupted" texture parts
 - QIangIQsNovitiate: download and install page for Sister Lacrima in lacrima/
 - QIangIQsNovitiate: README, Sister Lacrima glove update (get the _Mesh zips again)
