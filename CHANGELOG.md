@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsTalentSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsMarkersSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsLobbySuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsHUDSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
