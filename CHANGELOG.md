@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsGeneralEnemyOutliner: thickness variable options in plain words
 - QIangIQsCookedMacroManager: stack and threshold unit texts no longer show as code names
 - QIangIQsChatOutput: menu shows its texts (they all showed as code names)
 - QIangIQsWeaponSuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
