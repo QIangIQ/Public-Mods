@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsNovitiate_Lacrima_BloodRose_Mesh: gloves and bracers rebuilt from her original shape, metal parts no longer bend, first and third person
 - QIangIQsNovitiate_Lacrima_LustRose_Mesh: gloves and bracers rebuilt from her original shape, metal parts no longer bend, first and third person
 - QIangIQsNovitiate_Lacrima_Base_Mesh: gloves and bracers rebuilt from her original shape, metal parts no longer bend, first and third person
 - QIangIQsMemoryDoctor: heap HUD no longer pops up on its own and the FPS/heap overlay starts off
