@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsNovitiate: download and install page for Sister Lacrima in lacrima/
 - QIangIQsNovitiate: README, Sister Lacrima glove update (get the _Mesh zips again)
 - QIangIQsNovitiate_Lacrima_WhiteRose_Mesh: gloves and bracers rebuilt from her original shape, metal parts no longer bend, first and third person
 - QIangIQsNovitiate_Lacrima_BloodRose_Mesh: gloves and bracers rebuilt from her original shape, metal parts no longer bend, first and third person

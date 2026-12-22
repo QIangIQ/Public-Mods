@@ -4,6 +4,8 @@ Darktide mods by QIangIQ, each a separate zip in [`mods/`](mods). Dioscurio's mo
 
 The QIQ Companion second-monitor app, its in-game mod and setup steps are in [`companion-app/`](companion-app).
 
+Sister Lacrima (Novitiate model) comes in several files: download and install steps are in [`lacrima/`](lacrima).
+
 ## Install
 1. Install the Darktide Mod Framework (DMF) and Darktide Mod Loader.
 2. Unzip a mod into `Warhammer 40,000 DARKTIDE\mods\` so you get `mods\<ModName>\<ModName>.mod`.
@@ -23,7 +25,7 @@ QIangIQsSwordShield
 QIangIQsBell                # below CustomAssets and below SoloPlay if you use it
 ```
 
-- `QIangIQsNovitiate` (8.0.0) puts the Sister Lacrima model on your own characters of the official Novitiate class. It needs Custom Assets 3.x; download the code zip plus the `_Mesh` and `_Textures` zips of each model set you want (see `mods/QIangIQsNovitiate.zip`'s README).
+- `QIangIQsNovitiate` (8.0.0) puts the Sister Lacrima model on your own characters of the official Novitiate class. It needs Custom Assets 3.x; download the code zip plus the `_Mesh` and `_Textures` zips of each model set you want (step by step, with direct links: [`lacrima/`](lacrima)).
 - `QIangIQsJavelin` and `QIangIQsSwordShield` do not need `SimpleAudio` or any other helper mod; Custom Assets only adds the models and icons.
 
 ## Single-file fixes (2026-10-27)
