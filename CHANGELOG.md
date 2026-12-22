@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsArknightsEmber: 1.1.1, ponytails stay behind her body instead of swinging through it
 - QIangIQsAnkha: 1.0.1, long hair stays behind her body instead of swinging through it
 - QIangIQsAhram: 1.1.1, fingertips bend like the game's instead of standing too straight
 - QIangIQsRaidenShogun: 1.5.0, wrists turn with the hand instead of pinching, fingertips bend like the game's, rounder shapes
