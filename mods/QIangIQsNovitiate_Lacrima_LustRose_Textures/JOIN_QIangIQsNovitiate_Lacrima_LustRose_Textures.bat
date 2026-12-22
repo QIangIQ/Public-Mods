@@ -1,0 +1,5 @@
+@echo off
+cd /d "%~dp0"
+copy /b QIangIQsNovitiate_Lacrima_LustRose_Textures.zip.001+QIangIQsNovitiate_Lacrima_LustRose_Textures.zip.002+QIangIQsNovitiate_Lacrima_LustRose_Textures.zip.003+QIangIQsNovitiate_Lacrima_LustRose_Textures.zip.004+QIangIQsNovitiate_Lacrima_LustRose_Textures.zip.005 QIangIQsNovitiate_Lacrima_LustRose_Textures.zip
+echo Done: QIangIQsNovitiate_Lacrima_LustRose_Textures.zip (SHA-256 7199a7f747cc79d990ad45ea788405da807f37db469745a02063baa18fac868b)
+pause
