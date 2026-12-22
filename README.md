@@ -1,6 +1,6 @@
 # Public Mods
 
-Darktide mods by QIangIQ, plus the `Dioscurio-*` mods by Dioscurio. Each mod is a separate zip in [`mods/`](mods).
+Darktide mods by QIangIQ, each a separate zip in [`mods/`](mods). Dioscurio's mods (`Dioscurio-*` zips) are kept apart in their own folder, [`dioscurio/`](dioscurio).
 
 The QIQ Companion second-monitor app, its in-game mod and setup steps are in [`companion-app/`](companion-app).
 
@@ -96,7 +96,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - All of these are untested in game unless the mod's own page says otherwise.
 
 **2026-11-20**
-- Dioscurio's mods are now here too, as `Dioscurio-*` zips: `DioProfiler` (per-mod frame profiler), `DiosPotato` (render settings below what the menu allows), `DiosSimplePowah`, `DiosWardrobe` (For the Drip by Adspartan, MIT, with Vox Manifold outfit sharing) and `DiosWardrobeExtra`, `EquipCrashGuard`, `DiosHavocTracker`, `DiosSorter`, `DiosMarkerTool`, `DiosHandholder`, `DiosWarpSickness` and `FoxyJumpscareMod`.
+- Dioscurio's mods are now here too, as `Dioscurio-*` zips in [`dioscurio/`](dioscurio): `DioProfiler` (per-mod frame profiler), `DiosPotato` (render settings below what the menu allows), `DiosSimplePowah`, `DiosWardrobe` (For the Drip by Adspartan, MIT, with Vox Manifold outfit sharing) and `DiosWardrobeExtra`, `EquipCrashGuard`, `DiosHavocTracker`, `DiosSorter`, `DiosMarkerTool`, `DiosHandholder`, `DiosWarpSickness` and `FoxyJumpscareMod`.
 - Also here: `DiosFixedAura`, `DiosFixedCaptainShield` and `DiosFixedCursedBlade` (Aura, Captain Shield and Cursed Blade by Seph) and `DiosFixedForTheEmperor` (For the Emperor by Seventeen), each with the original author's permission. They register under the original mod ids, so remove the original folder before installing one.
 - `DiosWarpSickness` and `FoxyJumpscareMod` are **source only**: the art and audio they use belong to Supercell, Scott Cawthon and other rights holders, and are not redistributed here. Both carry an `assets/README.txt` saying what is missing and where it came from. They install and run without those files; the missing parts simply do not draw or make a noise.
 
