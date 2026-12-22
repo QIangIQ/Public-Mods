@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsArmourySuite: menu texts: no more code names (texts a feature never defined now show as words), clearer hitbox names
 - QIangIQsCombatHUD: Hit Volumes 0.1.1: no LineObject 'reset' error spam while a level loads
 - QIangIQsMeltaHandling: Melta Handling 1.3.2: target entries named Rinda, Rodin and Prophet of Decay (`9785a52`)
 - QIangIQsMeltaHandling: Melta Handling 1.3.1: DESCRIPTION.txt for 1.3.1 (daemonhosts only when awake and fighting, Heinous Rituals ritualists first; the 1.3.1 code went out in 6839e2c under the 1.3.0 message) (`710882c`)
