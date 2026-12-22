@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-22
 
+- QIangIQsSteelKanabo: 1.2.0, Cyberpunk Kanabo on the Cruncher (Ogryn two-handed hammer) with its own toggle and fit sliders; Steel Kanabo model now in the zip
 - QIangIQsTeamCooldownBars: size and position tooltips show again (keys did not match)
 - QIangIQsGeneralEnemyOutliner: thickness variable options in plain words
 - QIangIQsCookedMacroManager: stack and threshold unit texts no longer show as code names
