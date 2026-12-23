@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- QIangIQsAhram: first-person arms follow other mods' arm rigs (stimms, weapon animations)
 - QIangIQsRaidenShogun: first-person arms follow other mods' arm rigs (stimms, weapon animations)
 - QIangIQsStimms: 0.1.2, stimms work with custom character skins (the skin's own hands hold the stimm)
 - QIangIQsPaimon: 1.2.0, Paimon also replaces the Ecclesiarchy cherub backpack (own size, height and turn options)
