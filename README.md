@@ -39,6 +39,12 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - Mods with models, textures or audio from other games (CS2, Horizon Walker, Warframe, Genshin Impact, Satisfactory, Boltgun, Mullet Mad Jack and others) contain material that belongs to its owners, shared for personal use only.
 
 ## Recently added
+**2026-12-23**
+- `QIangIQsGeneralEnemyOutliner` is no longer in `QIangIQsUtilitySuite`; it is only a standalone mod now (like `QIangIQsCookedMacroManager` and `QIangIQsGeneralEnemyTracker`). To keep enemy outlines, install `QIangIQsGeneralEnemyOutliner.zip` and add `QIangIQsGeneralEnemyOutliner` to `mod_load_order.txt`; your outline settings are read from its own name.
+- `QIangIQsGeneralEnemyOutliner` and `QIangIQsGeneralEnemyTracker` are listed in the mod menu under their folder names.
+- The Mastery button (Go To Mastery, the way to Hadron's mastery menu from the inventory) in `QIangIQsArmourySuite` starts on again. It was switched off on 2026-12-22 under the label "Armoury shortcut keys"; if it is still off for you, turn it on in Mod Options.
+- Suites and `QIangIQsAntiSpecialist`: a PC with a file named `QIangIQs_keep_my_settings.txt` in the `mods` folder is skipped by the one-time switch-offs. Not yet tested in game.
+
 **2026-12-22**
 - Removed from the suites: Weapon macros (`QIangIQsCookedMacroManager`, was in the Utility Suite), the Rinda Karnak kit (`QIangIQsRindaKarnak`, was in the Havoc Tools Suite), the two-handed chainsword (`QIangIQsChainsword2h`) and the Sprayer Ogryn boss (`QIangIQsSprayerOgryn`). `QIangIQsWeaponSuite` held only those last two, so it is retired: delete its folder and its line in `mod_load_order.txt`. All four are still available as their own mods. Your saved settings for them stay in `user_settings.config` under their own names.
 - These suite features now start off, and are switched off once for existing installs (turn back on in Mod Options; your choice is kept after that): Ability duration timer, Accuracy readout, Range finder, Toughness overflow meter, Toughness rate dial (`QIangIQsCombatHUD`); Account names next to characters (`QIangIQsLobbySuite`); Armoury shortcut keys, Buy until a rating (`QIangIQsArmourySuite`); Auto quell (`QIangIQsUtilitySuite`); Twins fixes (`QIangIQsHavocToolsSuite`). Not yet tested in game.

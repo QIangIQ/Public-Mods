@@ -6,6 +6,10 @@ Every commit to this repository adds a line here, newest first, under its date (
 
 To add a line, run `python .github/changelog.py add "<commit subject>"` and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
 
+## 2026-12-23
+
+- Outliner leaves the Utility Suite (standalone only); outliner and tracker named by folder; Mastery button starts on again; one-time switch-offs skip a PC with QIangIQs_keep_my_settings.txt
+
 ## 2026-12-22
 
 - QIangIQsZhuangFangyi: 1.1.1, long hair stays behind her body instead of swinging through it
