@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- README: AC6 HUD 0.1.7 in recently added
 - QIangIQsAC6HUD: 0.1.7, the sortie page shows the mission's picture in the empty frame of the mission card
 - Outliner leaves the Utility Suite (standalone only); outliner and tracker named by folder; Mastery button starts on again; one-time switch-offs skip a PC with QIangIQs_keep_my_settings.txt
 

@@ -40,6 +40,7 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 
 ## Recently added
 **2026-12-23**
+- Updated: `QIangIQsAC6HUD` 0.1.7: the AC6 sortie page (mission lobby) shows the mission's own picture in the frame in the middle of the mission card, which was empty. Also in this update (0.1.6): Ayre has 10 lines for a boss kill and 9 for a Trapper kill, in random order. Not yet tested in a live mission.
 - `QIangIQsGeneralEnemyOutliner` is no longer in `QIangIQsUtilitySuite`; it is only a standalone mod now (like `QIangIQsCookedMacroManager` and `QIangIQsGeneralEnemyTracker`). To keep enemy outlines, install `QIangIQsGeneralEnemyOutliner.zip` and add `QIangIQsGeneralEnemyOutliner` to `mod_load_order.txt`; your outline settings are read from its own name.
 - `QIangIQsGeneralEnemyOutliner` and `QIangIQsGeneralEnemyTracker` are listed in the mod menu under their folder names.
 - The Mastery button (Go To Mastery, the way to Hadron's mastery menu from the inventory) in `QIangIQsArmourySuite` starts on again. It was switched off on 2026-12-22 under the label "Armoury shortcut keys"; if it is still off for you, turn it on in Mod Options.
