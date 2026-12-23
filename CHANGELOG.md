@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- QIangIQsNovitiate: 8.1.2, Lacrima now loads with Custom Assets 3.0.0 as downloaded (it asked only for the old API version and stayed off without a message); /lacrima says when Custom Assets 3.0.0+ is missing
 - QIangIQsNovitiate: 8.1.1, Lacrima load errors no longer tell players to run a patcher (Custom Assets 3.0 patches at game start); they say to check the Custom\lacrima folder and Custom Assets version, then restart
 - QIangIQsGuaranteeSuite: 1.0.1, Broker Auto Stim resets its state on spawn again (when you host) and its spawn listener is removed when turned off or unloaded; modules read the local player safely
 - QIangIQsZhuangFangyi: 1.1.2, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
