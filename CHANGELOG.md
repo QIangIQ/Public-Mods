@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- QIangIQsHeavy: 1.3.1, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
 - QIangIQsGrendelPrime: 1.1.1, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
 - QIangIQsEmber: 1.9.2, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
 - QIangIQsEleanorGemini: 1.0.1, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
