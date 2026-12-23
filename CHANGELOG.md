@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- QIangIQsChainLaspistol: 1.3.3, custom character skin arms follow the brace
 - QIangIQsChainaxe2h: 0.3.3, custom character skin arms follow the animations
 - QIangIQsAhram: first-person arms follow other mods' arm rigs (stimms, weapon animations)
 - QIangIQsRaidenShogun: first-person arms follow other mods' arm rigs (stimms, weapon animations)
