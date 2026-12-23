@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-23
 
+- QIangIQsAhram: 1.1.2, first-person hands stay on the weapon when the skin is respawned mid-session, no error after a mission ends
 - QIangIQsPowerAxe: 0.6.3, custom character skin arms follow the animations
 - QIangIQsJavelin: 0.1.2, custom character skin arms follow the animations
 - QIangIQsChainLaspistol: 1.3.3, custom character skin arms follow the brace
