@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsPowerAxe: state table key renamed from _arms to _state (crash fix)
 - QIangIQsJavelin: state table key renamed from _arms to _state (crash fix)
 - QIangIQsStimms: state table key renamed from _arms to _state (crash fix)
 - QIangIQsStiletto: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
