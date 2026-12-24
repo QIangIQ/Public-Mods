@@ -6,6 +6,10 @@ Every commit to this repository adds a line here, newest first, under its date (
 
 To add a line, run `python .github/changelog.py add "<commit subject>"` and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
 
+## 2026-12-24
+
+- QIangIQsPsykaniumSpawns: new mod, Psykanium test targets: Havoc 40 Rodin and Rinda, Poxwalker Spewer and captains auto-spawn passive at fixed spots, Havoc 40 health and hit mass on every Psykanium enemy, /psy for more
+
 ## 2026-12-23
 
 - QIangIQsNovitiate: 8.1.2, Lacrima now loads with Custom Assets 3.0.0 as downloaded (it asked only for the old API version and stayed off without a message); /lacrima says when Custom Assets 3.0.0+ is missing
