@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsDauntlessMaul: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
 - QIangIQsCrossbow: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
 - QIangIQsUtilitySuite: new feature HUD Pacing, runs the game's own HUD at a set rate (default 30 per second) for more FPS; mod HUD elements untouched, steps aside for UI Throttle
 - QIangIQsPsykaniumSpawns 1.2.1: fixed Psykanium targets keep 2.75 m clear of the game's own targets (no more clipping)
