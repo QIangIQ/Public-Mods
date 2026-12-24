@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsCitrinePrime: 1.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsCitlali: 1.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsChainaxe2h: 0.3.4, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsChainLaspistol: 1.3.4, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
