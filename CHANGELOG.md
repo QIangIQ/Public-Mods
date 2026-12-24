@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsBowieKnife: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
 - QIangIQsBayonet: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
 - Removed 10 code-only mods whose models can't be shared (AlienQueen, Hornet, Anubis, DominanceAnubis, Ankha, KulveTaroth, Factory, Wallclimber, SkullRuneblade, PhotoMode), owner's call
 - QIangIQsBell 0.2.16 full and lite: map models converted to the Darktide 1.14 format (63-byte material headers, unit v118) and API check accepts 2 or 1, so Custom Assets 3.0.0 loads the map for players
