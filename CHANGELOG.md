@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsRoadhog: 1.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsReviveDance: 0.4.1, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message; the Ogryn California Gurls revive unit is converted to the 1.14 format
 - QIangIQsRaidenShogun: 1.5.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsPrototype: 1.3.1, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
