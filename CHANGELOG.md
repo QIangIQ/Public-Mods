@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsBell hotfix 7: sky dome model converted to the Darktide 1.14 format and API check accepts 2 or 1, so Custom Assets 3.0.0 loads it for players
 - QIangIQsSwordShield: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
 - QIangIQsDauntlessMaul: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
 - QIangIQsCrossbow: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)

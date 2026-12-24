@@ -445,7 +445,7 @@ end
 
 local function load_map()
     custom_assets = custom_assets or get_mod("CustomAssets")
-    if not custom_assets or not custom_assets.is_api_compatible or not custom_assets.is_api_compatible(1) then
+    if not custom_assets or not custom_assets.is_api_compatible or not (custom_assets.is_api_compatible(2) or custom_assets.is_api_compatible(1)) then
         say("Custom Assets (API 1) is missing")
         return
     end
