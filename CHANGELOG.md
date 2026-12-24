@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsSurf: 1.2.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsStimms: accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsStiletto: 1.1.16, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsSteelKanabo: 1.2.1, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
