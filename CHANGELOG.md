@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsHorizonGuns: 1.0.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsHaloGallery: 1.1.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsGoldenBloodSword: 1.2.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsGlock: 1.1.13, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
