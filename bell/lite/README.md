@@ -10,7 +10,7 @@ It is an overlay for an existing QIangIQsBell 0.2.16 install, and includes hotfi
 
 **Get it:** download the 5 `QIangIQsBell-lite.zip.00x` files and `JOIN_BELL_LITE.bat` into one folder. Open `QIangIQsBell-lite.zip.001` with 7-Zip or WinRAR, or double-click `JOIN_BELL_LITE.bat` to make `QIangIQsBell-lite.zip`.
 
-SHA-256 of the joined zip: `3320fdcac86f4bad0585f61b1857970ec8e2cd84c3bcc89d952f83b0096830fd`
+SHA-256 of the joined zip: `1290217064b465bb0c26ac3f476164b027e5a849f89e2d9cc318a36f0b564aa5`
 
 **Install**
 1. Install the normal QIangIQsBell first (see the folder above).

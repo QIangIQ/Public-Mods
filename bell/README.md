@@ -10,7 +10,7 @@ The map is 898 MB, more than GitHub allows in one file, so it is split into 10 p
 - open `QIangIQsBell.zip.001` with 7-Zip or WinRAR (they read the other parts by themselves), or
 - double-click `JOIN_BELL.bat`, which makes `QIangIQsBell.zip`.
 
-SHA-256 of the joined zip: `ea0466d1b2d836526a9f0e4529a3aafa6a2ea357df32d5552050aba2ac88c6fd`
+SHA-256 of the joined zip: `53d692a5a75b7f7047c5a977c00b587d2bd57fcd454cdb78934d00cb21519188`
 
 **Install**
 1. Extract into `Warhammer 40,000 DARKTIDE/mods` so you get `mods/QIangIQsBell/QIangIQsBell.mod`.
