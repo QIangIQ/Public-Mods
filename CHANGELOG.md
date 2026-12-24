@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsOraxia: 1.0.3, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsOctaviaPrime: 1.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsNavia: 2.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
 - QIangIQsMesaHeirloom: 1.0.2, accepts Custom Assets 3.0.0 (API 2) as well as 2.x; it asked only for the old API version and stayed off without a message
