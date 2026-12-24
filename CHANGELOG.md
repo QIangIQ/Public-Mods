@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsChainaxe2h: state table key renamed from _arms to _state (crash fix)
 - QIangIQsPowerAxe: state table key renamed from _arms to _state (crash fix)
 - QIangIQsJavelin: state table key renamed from _arms to _state (crash fix)
 - QIangIQsStimms: state table key renamed from _arms to _state (crash fix)
