@@ -10,6 +10,6 @@ This mod is 129 MB, more than GitHub allows in one file, so it is split into 2 p
 - open `QIangIQsHorizonBlades.zip.001` with 7-Zip or WinRAR (they read the other parts by themselves), or
 - double-click `JOIN_QIangIQsHorizonBlades.bat`, which makes `QIangIQsHorizonBlades.zip`.
 
-SHA-256 of the joined zip: `428e2fa012c55674d07882ec4b8592b8062f81fc6a8e62717b9562f77119e50e`
+SHA-256 of the joined zip: `2f1ed74e0105c0748a80f472752a932a75292913411b2e8eeb682b9bbe63aa1b`
 
 **Install:** extract into `Warhammer 40,000 DARKTIDE/mods` so you get `mods/QIangIQsHorizonBlades/QIangIQsHorizonBlades.mod`, then add `QIangIQsHorizonBlades` to `mods/mod_load_order.txt`.
