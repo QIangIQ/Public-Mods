@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsMinigameSolver 0.3.1: event readout setting text names the Dark Communion hints too
 - QIangIQsMinigameSolver 0.3.0: event wave readout (kills or time left per terror event), target HP, items left, Mercantile and Dark Communion client hints
 - QIangIQsHorizonBlades: 1.2.7, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsWarframeArsenal: 1.0.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
