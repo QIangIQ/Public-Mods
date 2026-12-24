@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsStiletto: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
 - QIangIQsBowieKnife: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
 - QIangIQsBayonet: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
 - Removed 10 code-only mods whose models can't be shared (AlienQueen, Hornet, Anubis, DominanceAnubis, Ankha, KulveTaroth, Factory, Wallclimber, SkullRuneblade, PhotoMode), owner's call
