@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsStiletto: 1.1.17, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsSpearArsenal: 2.2.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsSkullRuneblade: 1.8.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsShardStaff: 0.1.4, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
