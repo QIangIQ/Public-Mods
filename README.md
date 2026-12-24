@@ -32,6 +32,7 @@ QIangIQsBell                # below CustomAssets and below SoloPlay if you use i
 Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each one goes to the same relative path under `Warhammer 40,000 DARKTIDE\mods\` (the folder inside `hotfix/` is the mod folder). Close the game first. No Custom Assets patcher run is needed for these.
 
 ## Notes
+- Removed on 2026-12-24 (their models can't be shared, so the code alone did nothing): `QIangIQsAlienQueen`, `QIangIQsHornet`, `QIangIQsAnubis`, `QIangIQsDominanceAnubis`, `QIangIQsAnkha`, `QIangIQsKulveTaroth`, `QIangIQsFactory`, `QIangIQsWallclimber`, `QIangIQsSkullRuneblade`, `QIangIQsPhotoMode`. Older lines below that name them are history.
 - `QIangIQsAnotherScoreboard` is based on AnotherScoreboard and `QIangIQsMultiBind` is based on MultiBind by Seph. Credit to their original authors.
 - The `*Prime`, `QIangIQsEmber` and `QIangIQsEmberWF` mods contain character models and textures converted from other games. They belong to their respective owners and are shared for personal use only.
 - Suites bundle mods by other authors (for example AutoLoot, BetterLoadouts, DynamicCrosshair, LookAround, NumericUI). Credit to their original authors.
