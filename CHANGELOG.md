@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsSkullRuneblade: 1.8.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsShardStaff: 0.1.4, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsRaidenShogun: 1.5.3, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsPrototype: 1.3.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
