@@ -8,6 +8,7 @@ To add a line, run `python .github/changelog.py add "<commit subject>"` and comm
 
 ## 2026-12-24
 
+- QIangIQsButterflyKnife: 1.8.16, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsBowieKnife: 1.1.17, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsBismuthSword: 1.5.3, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
 - QIangIQsBismuthRelicBlade: 1.4.2, no "destroyed object" error when settings change or the mod is switched off after a menu or mission closed
