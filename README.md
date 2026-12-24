@@ -40,6 +40,9 @@ Loose copies of the `.lua` files that changed, under [`hotfix/`](hotfix). Each o
 - Mods with models, textures or audio from other games (CS2, Horizon Walker, Warframe, Genshin Impact, Satisfactory, Boltgun, Mullet Mad Jack and others) contain material that belongs to its owners, shared for personal use only.
 
 ## Recently added
+**2026-12-24**
+- 23 mods that were code only now include their models, in the Darktide 1.14 format that Custom Assets 3.0.0 reads: EleanorGemini, MarieGemini, Jade, MesaHeirloom, ValkyrHeirloom, YareliPrime, ValkyrClaws, EphemeraGallery, HaloGallery, SyandanaGallery, Ordis, Torid, WarframeArsenal, Navia, MeleeArsenal, SpearArsenal, ArknightsEmber, ZhuangFangyi, Roadhog, Heavy, Yvonne, MakimaBean, VerdictAxe. Jade, MarieGemini and SyandanaGallery are over GitHub's size limit, so they are in parts in their own folders under `mods/` (run the JOIN file, or take the one-zip download from the `large-mods` release). If an older copy of one of these said "unknown custom asset", download it again.
+
 **2026-12-23**
 - Updated: `QIangIQsAC6HUD` 0.1.7: the AC6 sortie page (mission lobby) shows the mission's own picture in the frame in the middle of the mission card, which was empty. Also in this update (0.1.6): Ayre has 10 lines for a boss kill and 9 for a Trapper kill, in random order. Not yet tested in a live mission.
 - `QIangIQsGeneralEnemyOutliner` is no longer in `QIangIQsUtilitySuite`; it is only a standalone mod now (like `QIangIQsCookedMacroManager` and `QIangIQsGeneralEnemyTracker`). To keep enemy outlines, install `QIangIQsGeneralEnemyOutliner.zip` and add `QIangIQsGeneralEnemyOutliner` to `mod_load_order.txt`; your outline settings are read from its own name.
