@@ -8,6 +8,10 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsDangerZones 0.11.0: sharper zone edges with a dark halo, and an outline on every pool hexagon
+  - Every zone edge now has a thin dark line just outside and inside it, so edges stay sharp on bright floors, in fire and in fog. New slider under Mod Options > Look: Dark edge halo (default 70 %, 0 = off).
+  - Fire, gas, slime and shock pools draw a crisp outline around each hexagon tile. New slider: Hexagon tile outlines (default 70 %, 0 = fill only).
+  - Not yet tested in game.
 - QIangIQsCookedMacroManager: Hold For Set Time heavy option (seconds slider)
   - New Heavy Buff Modifier choice Hold For Set Time with a Heavy Hold Time slider (0-3 s): melee heavies in sequences are held for that long, never released before the heavy counts and never past full charge
 - QIangIQsCookedMacroManager: melee options to hold heavies to full charge, Thrust/Slow and Steady/Crunch stack tracking fixed, weapon charge stages option
