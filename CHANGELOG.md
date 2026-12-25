@@ -8,6 +8,9 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsHorizonStaffs 2.1.4: first-person staff size now 1.0 so the shaft fills the hand
+  - In first person the staffs were drawn at 0.6 size, which made the shaft much thinner than a Darktide hand. The default is now 1.0. If you had changed it, the old value stays; set First-person size to 1.0 under Mod Options to match.
+  - Not yet tested in game.
 - QIangIQsDangerZones 0.11.0: sharper zone edges with a dark halo, and an outline on every pool hexagon
   - Every zone edge now has a thin dark line just outside and inside it, so edges stay sharp on bright floors, in fire and in fog. New slider under Mod Options > Look: Dark edge halo (default 70 %, 0 = off).
   - Fire, gas, slime and shock pools draw a crisp outline around each hexagon tile. New slider: Hexagon tile outlines (default 70 %, 0 = fill only).
