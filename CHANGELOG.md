@@ -8,6 +8,8 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsNovitiate 8.1.3: glow-parent gate
+  - Novitiate: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
 - QIangIQsHorizonStaffs 2.1.3: glow-parent gate
   - Horizon Staffs: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
 - QIangIQsHorizonOrbs 1.0.3: glow-parent gate
