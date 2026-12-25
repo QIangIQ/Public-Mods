@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 """Keep CHANGELOG.md up to date. Every commit to this repository adds one line.
 
-  python .github/changelog.py add "<commit subject>"   add a line under today's date (UTC)
+  python .github/changelog.py add "<commit subject>" --players "<what changes for players>" [--players "..."]
+                                                       add an entry under today's date (UTC). Every entry needs at
+                                                       least one --players note: plain words for standard users
+                                                       (what is new or fixed in game, what to do: download again,
+                                                       new setting, known issue). Discord posts these notes.
+  python .github/changelog.py add "<commit subject>" --repo-only
+                                                       a change with nothing for players (README, workflow, docs):
+                                                       listed here, not posted to Discord
   python .github/changelog.py sync [N]                 add any of the last N commits (default 200)
                                                        whose subject is not in the file yet
 
@@ -33,10 +40,13 @@ def save(text):
         f.write(text)
 
 
-def add_entry(text, line, date=None):
-    """Return text with `- line` added at the top of the `## date` section."""
+REPO_ONLY = " (repo only)"
+
+
+def add_entry(text, line, date=None, notes=()):
+    """Return text with `- line` (and its indented player notes) added at the top of the `## date` section."""
     date = date or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    bullet = "- " + clean(line)
+    bullet = "- " + clean(line) + "".join(f"\n  - {n.strip()}" for n in notes if n.strip())
     head = "## " + date
     lines = text.split("\n")
     if head in lines:
@@ -68,9 +78,29 @@ def cmd_sync(n):
     print(f"added {added} line(s)")
 
 
+def parse_add(args):
+    subject, notes, repo_only, i = [], [], False, 0
+    while i < len(args):
+        if args[i] in ("--players", "-p") and i + 1 < len(args):
+            notes.append(args[i + 1])
+            i += 2
+            continue
+        if args[i] == "--repo-only":
+            repo_only = True
+        else:
+            subject.append(args[i])
+        i += 1
+    return " ".join(subject), notes, repo_only
+
+
 def main(argv):
     if len(argv) >= 2 and argv[0] == "add":
-        save(add_entry(load(), " ".join(argv[1:])))
+        subject, notes, repo_only = parse_add(argv[1:])
+        if not subject or (not notes and not repo_only):
+            print("changelog: every entry needs --players \"<what changes for players, in plain words>\" "
+                  "(one or more), or --repo-only for changes players never see. Nothing written.")
+            return 2
+        save(add_entry(load(), clean(subject) + (REPO_ONLY if repo_only and not notes else ""), notes=notes))
     elif argv and argv[0] == "sync":
         cmd_sync(int(argv[1]) if len(argv) > 1 else 200)
     else:

@@ -2,27 +2,63 @@
 
 Changes to [Public-Mods](README.md): the public download set of QIangIQ's Darktide mods.
 
-Every commit to this repository adds a line here, newest first, under its date (UTC). Lines up to 2026-12-22 were rebuilt from the commit history.
+Every commit to this repository adds an entry here, newest first, under its date (UTC), with notes in plain words on what changes for players. New entries are posted to Discord automatically. Lines up to 2026-12-22 were rebuilt from the commit history.
 
-To add a line, run `python .github/changelog.py add "<commit subject>"` and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
+To add an entry, run `python .github/changelog.py add "<commit subject>" --players "<what changes for players>"` (or `--repo-only` for changes players never see) and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
+
+## 2026-12-25
+
+- Changelog entries carry plain-language notes for players (changelog.py add now requires --players or --repo-only); notes added to today's updates (repo only)
 
 ## 2026-12-24
 
 - 23 code-only mods now include their models (owner's picks), converted for Custom Assets 3.0.0; Jade, MarieGemini and SyandanaGallery split into parts
+  - These 23 mods were missing their models, so in game they only showed an "unknown custom asset" error: EleanorGemini, MarieGemini, Jade, MesaHeirloom, ValkyrHeirloom, YareliPrime, ValkyrClaws, EphemeraGallery, HaloGallery, SyandanaGallery, Ordis, Torid, WarframeArsenal, Navia, MeleeArsenal, SpearArsenal, ArknightsEmber, ZhuangFangyi, Roadhog, Heavy, Yvonne, MakimaBean, VerdictAxe.
+  - Now each zip includes its models, in the format Custom Assets 3.0.0 reads. Download again if you have an older copy.
+  - Jade, MarieGemini and SyandanaGallery are in parts because of their size: download all parts and run the JOIN file, or take the one-zip download from the large-mods release.
 - QIangIQsButterflyKnife 1.9.x: optional extra-inspects loader, inspect set setting, arm-unit scan crash fix, CS2-arms error path cannot re-enter, third-person knife uses real length
+  - Fixes two crashes (arm model search and the CS2 arms option).
+  - The third-person knife now has its real length.
+  - New: optional extra inspect animations and an inspect set setting in the mod options.
+  - Download the new zip and replace the old folder.
 - QIangIQsChainaxe2h: state table key renamed from _arms to _state (crash fix)
+  - Fixes a crash in this mod.
+  - Download the new zip and replace the old folder.
 - QIangIQsPowerAxe: state table key renamed from _arms to _state (crash fix)
+  - Fixes a crash in this mod.
+  - Download the new zip and replace the old folder.
 - QIangIQsJavelin: state table key renamed from _arms to _state (crash fix)
+  - Fixes a crash in this mod.
+  - Download the new zip and replace the old folder.
 - QIangIQsStimms: state table key renamed from _arms to _state (crash fix)
+  - Fixes a crash in this mod.
+  - Download the new zip and replace the old folder.
 - QIangIQsStiletto: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
+  - Fixes a crash that could happen when the mod looked for the arm model.
+  - Download the new zip and replace the old folder.
 - QIangIQsBowieKnife: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
+  - Fixes a crash that could happen when the mod looked for the arm model.
+  - Download the new zip and replace the old folder.
 - QIangIQsBayonet: arm-unit scan skips non-unit values; CS2-arms error path cannot re-enter (crash fix)
+  - Fixes a crash that could happen when the mod looked for the arm model.
+  - Download the new zip and replace the old folder.
 - Removed 10 code-only mods whose models can't be shared (AlienQueen, Hornet, Anubis, DominanceAnubis, Ankha, KulveTaroth, Factory, Wallclimber, SkullRuneblade, PhotoMode), owner's call
+  - These 10 mods are no longer offered for download: their models can't be shared, and without the models they only showed an "unknown custom asset" error. If you have one installed, you can remove it.
 - QIangIQsBell 0.2.16 full and lite: map models converted to the Darktide 1.14 format (63-byte material headers, unit v118) and API check accepts 2 or 1, so Custom Assets 3.0.0 loads the map for players
+  - The Bell map's models now load with Custom Assets 3.0.0. Before, the map came up empty or with missing pieces.
+  - Bell is in parts because of its size: download all parts and run the JOIN file, or take the one-zip download from the large-mods release. The lite version is updated too.
 - QIangIQsBell hotfix 7: sky dome model converted to the Darktide 1.14 format and API check accepts 2 or 1, so Custom Assets 3.0.0 loads it for players
+  - The sky dome now loads with Custom Assets 3.0.0 (it was missing before).
+  - Download the hotfix again if you use the Bell map.
 - QIangIQsSwordShield: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
+  - Before, Custom Assets 3.0.0 could not read its models, so they did not show up in game. Now they load.
+  - Download the new zip and replace the old folder.
 - QIangIQsDauntlessMaul: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
+  - Before, Custom Assets 3.0.0 could not read its models, so they did not show up in game. Now they load.
+  - Download the new zip and replace the old folder.
 - QIangIQsCrossbow: works with Custom Assets 3.0.0 for players (models converted to the Darktide 1.14 format: 63-byte material headers, unit v118, 1.14 shader copies; API check accepts 2 or 1)
+  - Before, Custom Assets 3.0.0 could not read its models, so they did not show up in game. Now they load.
+  - Download the new zip and replace the old folder.
 - QIangIQsUtilitySuite: new feature HUD Pacing, runs the game's own HUD at a set rate (default 30 per second) for more FPS; mod HUD elements untouched, steps aside for UI Throttle
 - QIangIQsPsykaniumSpawns 1.2.1: fixed Psykanium targets keep 2.75 m clear of the game's own targets (no more clipping)
 - QIangIQsMinigameSolver 0.3.1: event readout setting text names the Dark Communion hints too
