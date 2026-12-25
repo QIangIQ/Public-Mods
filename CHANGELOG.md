@@ -8,6 +8,8 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsCookedMacroManager: Hold For Set Time heavy option (seconds slider)
+  - New Heavy Buff Modifier choice Hold For Set Time with a Heavy Hold Time slider (0-3 s): melee heavies in sequences are held for that long, never released before the heavy counts and never past full charge
 - QIangIQsCookedMacroManager: melee options to hold heavies to full charge, Thrust/Slow and Steady/Crunch stack tracking fixed, weapon charge stages option
   - New melee option Hold To Full Charge (per weapon) and Always Hold Heavies To Full Charge (all melee): heavies are held until the game releases them fully charged
   - Thrust and Slow and Steady stack settings now wait for the real stack count (they released one stack early), and Crunch can be selected again
