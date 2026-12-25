@@ -8,6 +8,7 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsAhram: DESCRIPTION.txt back in the zip (left out by the 1.2.2 update) (repo only)
 - QIangIQsAhram 1.2.2: weapons stay where they belong (stowed ones on her body), first-person shoulders no longer tear
   - Weapons you are not holding no longer snap to her hands; stowed weapons now hang on her hips and back (with QIangIQsArmourySuite's stowed weapons on).
   - The menu preview shows her the same way.
