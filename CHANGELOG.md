@@ -8,6 +8,8 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsHorizonMaulShields 1.2.4: glow-parent gate
+  - Horizon Maul Shields: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
 - QIangIQsBismuthSword 1.5.4: glow-parent gate
   - Bismuth Sword: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
 - QIangIQsAhram: DESCRIPTION.txt back in the zip (left out by the 1.2.2 update) (repo only)
