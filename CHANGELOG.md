@@ -8,6 +8,8 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- Removed the old loose QIangIQsNovitiate hotfix files (older than the 8.1.3 zip; copying them over 8.1.3 would break it)
+  - Novitiate: the old single-file fixes are gone; use the 8.1.3 zip
 - QIangIQsBell 0.2.19 hotfix 8: glow-parent gate for the sky dome; replaces hotfix 7
   - The Bell: the sky dome no longer shows magenta for players who don't run other glow mods; download hotfix 8 instead of hotfix 7 (it also brings the 0.2.17 crash fixes)
 - QIangIQsHorizonBlades 1.3.4: glow-parent gate; public zip moves from 1.2.7 to the current code
