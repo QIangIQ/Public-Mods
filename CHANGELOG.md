@@ -8,6 +8,9 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsHorizonBlades 1.3.4: glow-parent gate; public zip moves from 1.2.7 to the current code
+  - Horizon Blades: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
+  - Horizon Blades: the download now has the current 1.3.x scripts (it was 1.2.7)
 - QIangIQsRaidenShogun 1.5.6: glow-parent gate; includes 1.5.5 (only the held weapon shown on her hands)
   - Raiden Shogun: glows no longer show magenta for players who don't run other glow mods (it loads the game packages its glow needs first)
   - Raiden Shogun: stowed weapons no longer snap to her hands; only the weapon she holds is shown there, in game and in menu previews (1.5.5)

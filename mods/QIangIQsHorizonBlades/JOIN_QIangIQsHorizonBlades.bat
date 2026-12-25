@@ -1,5 +1,5 @@
 @echo off
 cd /d "%~dp0"
 copy /b QIangIQsHorizonBlades.zip.001+QIangIQsHorizonBlades.zip.002 QIangIQsHorizonBlades.zip
-echo Done: QIangIQsHorizonBlades.zip (SHA-256 10edeae89d3bc3f6a9e4ed16508fcc0d2f8844e17c5e9529ca285a62d06bba77)
+echo Done: QIangIQsHorizonBlades.zip (SHA-256 6d53c8c8e6060b9580451a56fe31b283313d1badf537ee5219e30eed73dcc2fc)
 pause
