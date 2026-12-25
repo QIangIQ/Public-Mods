@@ -8,6 +8,11 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsAhram 1.2.2: weapons stay where they belong (stowed ones on her body), first-person shoulders no longer tear
+  - Weapons you are not holding no longer snap to her hands; stowed weapons now hang on her hips and back (with QIangIQsArmourySuite's stowed weapons on).
+  - The menu preview shows her the same way.
+  - In first person, her chest now turns with the shoulders, so the shoulder skin no longer tears on animated poses (stimms, emotes and other arm animations).
+  - Only the scripts changed: download the new zip and replace the QIangIQsAhram folder. Not yet tested in game.
 - Changelog entries carry plain-language notes for players (changelog.py add now requires --players or --repo-only); notes added to today's updates (repo only)
 
 ## 2026-12-24
