@@ -8,6 +8,10 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsHorizonBlades 1.3.5: new Grip width setting; shivs, knives and relic blades sized to fill a Darktide hand
+  - Darktide hands are about 1.5x bigger than the hands these blades were made for, so on shivs and knives only part of the hand fit the grip. New per-weapon slider Grip width (thickens hilt and blade, keeps the length).
+  - New defaults: shivs and combat knives size 1.5 and grip width 2, relic blades grip width 1.5. Sizes you saved before stay as they were; set them under Mod Options if you want the new look.
+  - Download both parts again (or the one-zip link) and replace the folder. Not yet tested in game.
 - QIangIQsHorizonStaffs 2.1.4: first-person staff size now 1.0 so the shaft fills the hand
   - In first person the staffs were drawn at 0.6 size, which made the shaft much thinner than a Darktide hand. The default is now 1.0. If you had changed it, the old value stays; set First-person size to 1.0 under Mod Options to match.
   - Not yet tested in game.
