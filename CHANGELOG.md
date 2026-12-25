@@ -8,6 +8,7 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- Glow-parent zips (Bell hotfix 8, BismuthSword, HorizonBlades, HorizonMaulShields, HorizonOrbs, HorizonStaffs, Novitiate, RaidenShogun): code comment reworded, no behaviour change (repo only)
 - Removed the old loose QIangIQsNovitiate hotfix files (older than the 8.1.3 zip; copying them over 8.1.3 would break it)
   - Novitiate: the old single-file fixes are gone; use the 8.1.3 zip
 - QIangIQsBell 0.2.19 hotfix 8: glow-parent gate for the sky dome; replaces hotfix 7
