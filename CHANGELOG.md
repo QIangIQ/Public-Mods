@@ -8,6 +8,10 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-25
 
+- QIangIQsCookedMacroManager: melee options to hold heavies to full charge, Thrust/Slow and Steady/Crunch stack tracking fixed, weapon charge stages option
+  - New melee option Hold To Full Charge (per weapon) and Always Hold Heavies To Full Charge (all melee): heavies are held until the game releases them fully charged
+  - Thrust and Slow and Steady stack settings now wait for the real stack count (they released one stack early), and Crunch can be selected again
+  - New Weapon Charge Stages option waits for a weapon's own heavy charge stages; a few weapons no longer turn a sequence heavy into a light
 - Glow-parent zips (Bell hotfix 8, BismuthSword, HorizonBlades, HorizonMaulShields, HorizonOrbs, HorizonStaffs, Novitiate, RaidenShogun): code comment reworded, no behaviour change (repo only)
 - Removed the old loose QIangIQsNovitiate hotfix files (older than the 8.1.3 zip; copying them over 8.1.3 would break it)
   - Novitiate: the old single-file fixes are gone; use the 8.1.3 zip
