@@ -6,6 +6,14 @@ Every commit to this repository adds an entry here, newest first, under its date
 
 To add an entry, run `python .github/changelog.py add "<commit subject>" --players "<what changes for players>"` (or `--repo-only` for changes players never see) and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
 
+## 2026-12-26
+
+- QIangIQsHandholderServant 0.25.3: lets QIangIQ call your combat ability in Havoc (receive only)
+  - New download for people who play with QIangIQ: in Havoc missions QIangIQ can call your combat ability. It only receives (no keys, sends nothing); turning off Accept commands in Mod Options stops the orders.
+  - Chat orders are now accepted only from the real sender.
+  - Friends on an older Handholder Servant build should update: delete the old QIangIQsHandholderServant folder and unzip this one.
+  - Install: unzip into mods and add QIangIQsHandholderServant to mod_load_order.txt. Custom Assets is optional and only adds the order-received hand sign (run its patcher once). Not yet tested in game.
+
 ## 2026-12-25
 
 - QIangIQsHorizonBlades 1.3.5: new Grip width setting; shivs, knives and relic blades sized to fill a Darktide hand
