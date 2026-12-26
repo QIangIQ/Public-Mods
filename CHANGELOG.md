@@ -9,7 +9,7 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 ## 2026-12-26
 
 - QIangIQsHandholderServant 0.25.3: lets QIangIQ call your combat ability in Havoc (receive only)
-  - New download for people who play with QIangIQ: in Havoc missions QIangIQ can call your combat ability. It only receives (no keys, sends nothing); turning off Accept commands in Mod Options stops the orders.
+  - New download for people who play with QIangIQ: in Havoc missions QIangIQ can call your combat ability. It only receives orders (no keys, sends no orders; it shares a session code and which combat ability you have through the game presence data); turning off Accept commands in Mod Options stops the orders.
   - Chat orders are now accepted only from the real sender.
   - Friends on an older Handholder Servant build should update: delete the old QIangIQsHandholderServant folder and unzip this one.
   - Install: unzip into mods and add QIangIQsHandholderServant to mod_load_order.txt. Custom Assets is optional and only adds the order-received hand sign (run its patcher once). Not yet tested in game.
