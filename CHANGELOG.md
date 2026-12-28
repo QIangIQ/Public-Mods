@@ -6,6 +6,13 @@ Every commit to this repository adds an entry here, newest first, under its date
 
 To add an entry, run `python .github/changelog.py add "<commit subject>" --players "<what changes for players>"` (or `--repo-only` for changes players never see) and commit `CHANGELOG.md` in the same commit. `python .github/changelog.py sync` adds any recent commit that is missing.
 
+## 2026-12-28
+
+- QIangIQsChestPreview 1.3.0: based on Chest Preview 1.2.0 by aftensleuken (late joins, newer game builds)
+  - Rebuilt on Chest Preview 1.2.0 by aftensleuken: chest predictions now work after joining a mission late and keep learning when the game updates.
+  - Kept from the QIangIQs version: empty item categories counted on operations maps, chest openings matched to their items by time, fewer re-predictions. Late joins keep only the best 300 guesses (less stutter).
+  - The see-through-walls option is gone. Download again and replace the old folder. Not yet tested in game.
+
 ## 2026-12-26
 
 - QIangIQsHandholderServant 0.25.3: lets QIangIQ call your combat ability in Havoc (receive only)
