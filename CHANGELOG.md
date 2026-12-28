@@ -8,6 +8,10 @@ To add an entry, run `python .github/changelog.py add "<commit subject>" --playe
 
 ## 2026-12-28
 
+- QIangIQsMarkersSuite 1.1.2: Chest Preview 1.3.0, far chest item icon with +N, range per item, crash fix
+  - Chest Preview inside the suite updated to 1.3.0 (based on Chest Preview 1.2.0 by aftensleuken).
+  - Far chest markers show the predicted item and +N for further items; close up the full icon row shows.
+  - New range slider per item type (ammo, medical, stimms, materials, tomes); fixed a crash when a marked item was picked up. Download again and replace the old folder. Not yet tested in game.
 - QIangIQsChestPreview 1.3.0: based on Chest Preview 1.2.0 by aftensleuken (late joins, newer game builds)
   - Rebuilt on Chest Preview 1.2.0 by aftensleuken: chest predictions now work after joining a mission late and keep learning when the game updates.
   - Kept from the QIangIQs version: empty item categories counted on operations maps, chest openings matched to their items by time, fewer re-predictions. Late joins keep only the best 300 guesses (less stutter).
